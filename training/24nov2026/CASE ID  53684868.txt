@@ -1,0 +1,31 @@
+CASE ID:  53684868
+Registered On: 2026-11-22
+From: PDR TOS 
+
+        To: wmsejkpo@otpzmail.com 
+	CC: info@regway.com
+
+Hello Team,
+
+We have received a complaint that the domain name openindex(.)fun is involved in phishing.  
+
+Here is a link that will assist in understanding more about Phishing: https://www.phishing[.]org/what-is-phishing
+
+The following link is evidence of this domain name's involvement in phishing: https://snipboard.io/X6yNGL.jpg https://www.virustotal.com/gui/domain/openindex.fun?nocache=1
+
+Reported URLs: hxxps://openindex[.]fun
+
+Thus, we are compelled to suspend the domain name as such activities are against our AUP. The clause that prohibits this activity is mentioned below:
+
+=================================
+1. Prohibited Uses:
+a. No Illegal or Harmful Use – You may not use the Services to publish content or engage in activity that is harmful to others or illegal under applicable law, including without limitation in connection with any of the following illegal, harmful or fraudulent activities:
+xii. Phishing or engaging in identity theft
+=================================
+
+Do let us know if you have any queries.
+
+
+Regards,
+Abuse Mitigation Team
+PublicDomainRegistry

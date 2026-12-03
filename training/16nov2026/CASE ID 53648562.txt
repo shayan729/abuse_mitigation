@@ -1,0 +1,22 @@
+CASE ID: 53648562
+Registered On: 2026-11-12
+
+Hello Team,
+ 
+The problem that you have brought to our notice relates to how a domain 'myoperation-shopify[.]com' has been involved in illegal Internet activities like Trademark Infringement.
+ 
+As a Registrar we are bound by certain guidelines laid down by ICANN. We cannot suspend or delete the domain without any legal permission by the court of law. Regarding your company actually gaining control of this domain name, it can only be done once you exercise your right of filing a Uniform Domain Name Dispute Resolution Policy (UDRP) case with any of ICANN's UDRP Service Providers at ( http://www.icann.org/dndr/udrp/approved-providers.htm ) .
+ 
+The Uniform Domain-Name Dispute Resolution Policy (UDRP) has been adopted by ICANN-accredited Registrars in all gTLDs (.aero, .biz, .com, .coop, .info, .museum, .name, .net, .org, .pro). Dispute proceedings arising from alleged abusive registrations of domain names (for example, cybersquatting) may be initiated by a holder of trademark rights. The UDRP is a policy between a Registrar and its customer and is included in registration agreements for all ICANN-accredited registrars.
+ 
+References:
+Uniform Domain Name Dispute Resolution Policy - ( https://www.icann.org/en/contracted-parties/consensus-policies/uniform-domain-name-dispute-resolution-policy/uniform-domain-name-dispute-resolution-policy-01-01-2020-en )
+Rules for Uniform Domain Name Dispute Resolution Policy - ( http://www.icann.org/dndr/udrp/uniform-rules.htm )
+List of Approved Dispute-Resolution Service Providers - ( http://www.icann.org/dndr/udrp/approved-providers.htm )
+ 
+Feel free to update us in case of any further queries.
+ 
+ 
+Regards,
+Abuse Mitigation Team
+PublicDomainRegistry

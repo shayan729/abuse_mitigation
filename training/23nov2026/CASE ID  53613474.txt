@@ -1,0 +1,43 @@
+CASE ID:  53613474
+Registered On: 2007-04-16
+
+ From: PDR TOS 
+
+        To: sbfhealthcare+e438335b7bf5@yandex.com
+
+        BCC: domain@nettigritty.com
+Hello Team,
+
+We have been notified that the domain name 'sbfhealthcare(.)com' is involved in malicious activities like acting as a Rogue Pharmacy, specifically selling of medicinal products without a proper prescription.
+
+Here is a link that will assist in understanding more about Rogue pharmacy: https://www.fda.gov/drugs/drug-supply-chain-integrity/internet-pharmacy-warning-letters
+
+This link is a screenshot of the violation, for your reference: https://snipboard.io/s0S97m.jpg https://snipboard.io/bsQWzB.jpg
+
+Generally,  we would be compelled to suspend the domain name. The clause that prohibits this activity is mentioned below:
+
+AUP reference:
+===========================================================
+1. Prohibited Uses:
+a.No Illegal or Harmful Use – You may not use the Services to publish content or engage in activity that is harmful to others or illegal under applicable law, including without limitation in connection with any of the following illegal, harmful or fraudulent activities:
+iv. Engaging in the unlawful distribution of prescription medications, including, but not limited to, promotion, marketing, or sale of prescription medications without a valid prescription;
+===========================================================
+
+However, if you find this to be incorrect, please provide the following details, within 24 hrs:
+1. Purpose of Registration
+2. Proof of Incorporation
+3. Proof of Affiliation with the Medical Council of said Country
+4. Import/Export License of the pharmaceutical drugs being sold
+
+Please note, a failure to submit the requested documentation, so as to validate the registration and the business conducted, within the given time frame, will compel us to Suspend the domain name. 
+
+Please let us know if you have any queries.
+
+
+Regards,
+Abuse Mitigation Team
+PublicDomainRegistry 
+
+
+reply
+We are currently investigating the reported domain name 'sbfhealthcare(.)com' and shall take necessary action as per our AUP .

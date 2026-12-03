@@ -1,0 +1,18 @@
+IWI-02297860
+Registered On: 2026-02-09
+
+Hello Team, 
+ 
+This is in regards to our previous email. The allotted time-frame has elapsed and the phishing content associated with the domain name 'justmoveitpackers.com', is still active, indicating that no actions are taken. The supporting evidence is provided below, as a confirmation. 
+ 
+Evidence:  https://urlscan.io/result/01a1f821-8cfc-70b6-97ae-7acbd4f68ea8/
+
+phishing URL:  hxxps://_wildcard_.justmoveitpackers.com/home/newex/id-excel.html
+
+Hence, we are compelled to suspend the hosting services 'tenacityconsultancy(.)com' associated with the aforementioned domain. If you wish to have the services reinstated, please take down the phishing content and revert to us with confirmation. We shall verify and then reinstate the services associated with the domain name. 
+ 
+Do let us know if you have any further queries. 
+ 
+Regards, 
+Abuse Mitigation Team
+BigRock

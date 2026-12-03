@@ -1,0 +1,48 @@
+CASE ID:  53665605
+Registered On: 2013-01-03
+
+From: BigRock TOS  
+
+        To: kapsoncool@gmail.com
+Hello Team,
+ 
+We have received a complaint that the domain name 'dairykingz[.]com', hosted under the Reseller Linux Hosting (India) package 'clientscode[.]com' is involved in the propagation of malware.
+ 
+Here is a link that will assist in understanding more about malware: https://en.wikipedia.org/wiki/Malware
+ 
+The following link is evidence of this domain name/site's involvement:
+ 
+1. Malicious URLs: 
+	hxxps://dairykingz[.]com//test[.]php 
+	hxxp://dairykingz[.]com//test[.]php 
+
+2. Screenshot: https://snipboard.io/fKikBm.jpg
+ 
+Please take corrective steps to remove such files and secure the website files from malware infections by following the given steps:
+ 
+1. Scan the local computer for dangerous applications using a decent antivirus and anti-spyware tool.
+2. Update software to the most recent version available from vendors/developers, and seek support/forums for any known vulnerabilities/fixes/workarounds.
+3. If using third party themes/templates/plugins, be sure they have secured themes, plugins, and templates.
+4. Update all scripts and open-source apps, as well as remove any unnecessary scripts and applications.
+ 
+Such activities are against our AUP. The clause that prohibits this activity is mentioned below.
+ 
+AUP Reference:
+-------------------------------------------------------------
+1. Prohibited Uses:
+a. No Illegal or Harmful Use – You may not use the Services to publish content or engage in activity that is harmful to others or illegal under applicable law, including without limitation in connection with any of the following illegal, harmful or fraudulent activities:
+ii. Distributing malware or other malicious code;
+viii. Hosting or linking to a website intended to deceive the public including, but not limited to sites listed at aa419.org & escrow-fraud.com;
+-------------------------------------------------------------
+
+Please respond with a confirmation within 24 hours once remedial steps have been completed. Failure to respond within the given time-frame will result in the suspension of services.
+
+Please do not hesitate to contact us if you have any questions.
+
+ 
+Regards,
+Abuse Mitigation Team
+BigRock
+
+reply
+We are currently investigating the reported domain name 'dairykingz[.]com' and shall take necessary action as per our AUP .

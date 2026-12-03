@@ -1,0 +1,18 @@
+CASE ID: 53609485
+Registered On: 2022-01-23
+
+Complainant Responses:
+ 
+Hello Team (Email header template),
+ 
+Thank you for contacting us. In order to pursue our investigation we require certain evidence and verification which will help us reach a definite conclusion.
+ 
+Thus, to investigate your issue, please provide us with full email headers along with the body of the message in plain text format for the reported domain name 'fibrannet[.]com'.
+ 
+For a tutorial on how to do this please go to the following link: https://mxtoolbox.com/Public/Content/EmailHeaders/
+ 
+Do let us know if you have any queries.
+ 
+Regards, 
+Abuse Mitigation Team 
+PublicDomainRegistry

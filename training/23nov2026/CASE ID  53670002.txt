@@ -1,0 +1,33 @@
+CASE ID:  53670002
+Registered On: 2026-11-13
+
+From: BigRock TOS 
+
+        To: anypostuk@gmail.com
+Hello Team,
+
+We have received a complaint that the domain name 'iphoneappdevelopers(.)info' is involved in Spamming. 
+
+Here is a link that will assist in understanding more about Spamming: https://en.wikipedia[.]org/wiki/Spamming
+
+The following link is evidence of this domain name/site's involvement in Spamming: https://privatebin.support-tools.com/?6c17fa9b8404923c#55fuRKGV5rZW3o3pqXU5iMfcuXSXhGC6uMaYg8L6c126
+
+Generally, we would be compelled to suspend the domain name as such activities are against our AUP. The clause that prohibits this activity is mentioned below:
+AUP Reference
+=================================
+2. Zero Tolerance Spam Policy
+- You may not use the Services to send spam or bulk unsolicited messages. We maintain a zero tolerance policy for use of its network or services in any manner associated with the transmission, distribution or delivery of any bulk e-mail, including unsolicited bulk or unsolicited commercial e-mail, or the sending, assisting, or commissioning the transmission of commercial e-mail that does not comply with the U.S. CAN-SPAM Act of 2003 (“SPAM”).
+- “Safe lists,” purchased lists, and selling of lists will be treated as SPAM. We may terminate the account of any User who sends out SPAM with or without notice.
+=================================
+
+Thus, we request that you provide a detailed explanation for the Spamming activity, within 24 hrs. A failure to receive this request, within the given time frame, will result in a suspension of the domain name. 
+
+Do let us know if you have any queries.
+
+
+Regards,
+Abuse Mitigation Team
+BigRock
+
+reply
+We are currently investigating the reported domain name 'iphoneappdevelopers(.)info' and shall take necessary action as per our AUP .

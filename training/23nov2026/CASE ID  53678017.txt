@@ -1,0 +1,22 @@
+CASE ID:  53678017
+Registered On: 	2026-11-13
+
+malware- VT domain
+
+Hello Team (404 Template),
+Thank you for alerting us about this issue.
+
+Kindly note, the reported domains are currently not resolving to any malicious content. This implies that there is a possibility the content may have been taken down by the administrator. The supporting evidence is provided below, as a confirmation.
+
+Screenshot: https://snipboard.io/2fvUnq.jpg  
+
+However, if you believe this to be incorrect, kindly send us any of the following:
+1. a recent date and time-stamped screenshot of the web pages.
+2. the exact URL(s) on which the malicious content is being displayed.
+Upon receipt of a response, we shall review the case and take necessary actions as per our AUP/TOS.
+
+Feel free to reach out to us for further queries.
+
+Regards,
+Abuse Mitigation Team
+PublicDomainRegistry

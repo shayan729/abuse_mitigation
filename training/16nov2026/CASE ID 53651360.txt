@@ -1,0 +1,26 @@
+CASE ID: 53651360
+Registered On: 
+
+Hello Abhishek,
+
+Pursuant to our terms of service, we have suspended the following domain names for being involved in serious AUP Violations.
+
+'larpenfarms.info' 'larpenfarms.lol'
+
+Unfortunately, due to the severity of this violation, we are unable to provide you with access to your account, and your account has been
+permanently deleted.
+
+AUP:
+publicdomainregistry.com/legal/#aup
+
+Regards,
+Abuse Mitigation Team
+PublicDomainRegistry
+
+details to be added in the sheet
+PublicDomainRegistry	Complaint received 'From' email address	SF Case ID	Domain Name/Hosting Pkg.	Order ID	Parent Key	Customer ID	Registrar-on-Record (ROR)	Business Unit (BU)
+
+16th November 2026 lunarfullmoon@proton.me 53651360 larpenfarms.info larpenfarms.lol 127593729 127593727         999999999_247131_247133            21255285
+
+PDR Ltd. d/b/a PublicDomainRegistry.com BigRock
+ 	

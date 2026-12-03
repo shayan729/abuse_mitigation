@@ -1,0 +1,37 @@
+CASE ID:  53679447
+Registered On: 2024-12-28
+From: RC Abuse   
+
+        To: websansaarsol@gmail.com
+
+Hello Team,
+ 
+We have received a complaint that the domain name 'poojamadnanidesign[.]in', hosted under the Reseller Linux Hosting package websansaar(.)com, is involved in phishing. The domain name has been compromised to impersonate Nordea.
+
+Here is a link that will assist in understanding more about Phishing: https://www.phishing[.]org/what-is-phishing
+
+The following link is evidence of this domain name/site's involvement in phishing: https://snipboard.io/gXrF2f.jpg
+
+Phishing Links: hxxps://poojamadnanidesign[.]in/assets/css/pankki/f3-nordea/nordea/pankki/auth-login/index[.]php
+		hxxps://poojamadnanidesign[.]in/cc/gg/nordea/pankki/auth-login/
+
+Generally, we would be compelled to suspend the domain name as such activities are against our AUP. The clause that prohibits this activity is mentioned below:
+
+AUP Reference
+=================================
+1. Prohibited Uses:
+a. No Illegal or Harmful Use – You may not use the Services to publish content or engage in activity that is harmful to others or illegal under applicable law, including without limitation in connection with any of the following illegal, harmful or fraudulent activities:
+xii. Phishing or engaging in identity theft
+=================================
+
+Please remove the phishing link from the hosting package within 24 hours. Failure to comply with the recommended suggestion, within the given time frame, will compel us to Suspend the hosting services associated with the aforementioned domain name. 
+
+Do let us know if you have any queries.
+
+
+Regards,
+Abuse Mitigation Team
+ResellerClub
+
+reply
+We are currently investigating the reported domain name 'poojamadnanidesign[.]in' and shall take necessary action as per our AUP .

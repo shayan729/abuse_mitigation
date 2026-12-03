@@ -1,0 +1,33 @@
+CASE ID: 53668114
+Registered On: 2026-07-04
+ From: PDR TOS 
+
+        To: ilbol@tutamail.com
+
+Hello Team,
+
+We have received a complaint that the domain name blackbti(.)exchange is involved in phishing. The domain name has been registered to impersonate ________ 
+
+Here is a link that will assist in understanding more about Phishing: https://www.phishing[.]org/what-is-phishing
+
+The following link is evidence of this domain name's involvement in phishing: https://urlscan.io/result/01a1f2b9-2fa5-747e-8b7c-fca5f97fe9e5/
+
+Reported URLs: hxxps://blackbti[.]exchange/
+
+Thus, we are compelled to suspend the domain name as such activities are against our AUP. The clause that prohibits this activity is mentioned below:
+
+=================================
+1. Prohibited Uses:
+a. No Illegal or Harmful Use – You may not use the Services to publish content or engage in activity that is harmful to others or illegal under applicable law, including without limitation in connection with any of the following illegal, harmful or fraudulent activities:
+xii. Phishing or engaging in identity theft
+=================================
+
+Do let us know if you have any queries.
+
+
+Regards,
+Abuse Mitigation Team
+PublicDomainRegistry
+
+reply
+We have reviewed your complaint and, pursuant to our Terms of Service (TOS), have suspended the reported domain name. The suspension shall reflect within 4 to 6 hours.

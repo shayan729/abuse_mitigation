@@ -1,0 +1,45 @@
+CASE ID: 53629257
+Registered On: 2025-01-29
+
+
+Hello Team, (Malware Template - 24 hrs),
+ 
+Please be informed that the domain name 'kmspico[.]run', is involved in malware propagation. The links listed below have been discovered and must be removed from the hosting package.
+ 
+Here is a link that will assist in understanding more about Malware: https://en.wikipedia.org/wiki/Malware
+ 
+The supporting evidence is provided below.
+ 
+Malicious URL:hxxps://www[.]kmspico[.]run/
+ 
+Screenshot:https://snipboard.io/YToEXu.jpg
+ 
+Please take corrective steps to remove such files and secure the website files from malware infections by following the given steps:
+ 
+1. Scan the local computer for dangerous applications using a decent antivirus and anti-spyware tool.
+2. Update software to the most recent version available from vendors/developers, and seek support/forums for any known vulnerabilities/fixes/workarounds.
+3. If using third party themes/templates/plugins, be sure they have secured themes, plugins, and templates.
+4. Update all scripts and open-source apps, as well as remove any unnecessary scripts and applications.
+5. After an account is compromised the best possible solution is to upload a backup of the site from a date before the intrusion and to change every password associated with the account to something that is secure. It can be very hard to locate these hidden backdoors ( the code added to a page is just a few bytes, you may not even see a change in the file sizes). If a backup is not available you can try to remove files yourself or consult professional malware cleaning service.
+6. Scan the hosting package and remove all the infected files that are detected.
+ 
+Such activities are against our AUP. The clause that prohibits this activity is mentioned below.
+ 
+AUP Reference:
+-------------------------------------------------------------
+1. Prohibited Uses:
+a. No Illegal or Harmful Use – You may not use the Services to publish content or engage in activity that is harmful to others or illegal under applicable law, including without limitation in connection with any of the following illegal, harmful or fraudulent activities:
+ii. Distributing malware or other malicious code;
+viii. Hosting or linking to a website intended to deceive the public including, but not limited to sites listed at aa419.org & escrow-fraud.com;
+-------------------------------------------------------------
+ 
+Please respond with a confirmation within 24 hours once remedial steps have been completed. Failure to respond within the given time-frame will result in the suspension of the domain name.
+ 
+Please do not hesitate to contact us if you have any questions.
+ 
+ 
+Regards,
+Abuse Mitigation Team
+_____________
+
+We are currently investigating the reported domain name 'kmspico[.]run' and shall take necessary action as per our AUP .

@@ -1,0 +1,27 @@
+CASE ID:  53678758
+Registered On: 1997-12-18
+
+If the hosting is with us but not resolving:  
+ 
+Hello Team,
+
+Thank you for your report.
+
+We have reviewed your request and confirm that the reported content has been removed from our hosting platform and is no longer accessible on our servers.
+
+Screenshot:
+
+
+Please be aware that, although the content has been taken down, it may still appear in Google Search results temporarily due to caching or indexing by Google. 
+As a hosting provider, we do not control third-party search engines and cannot remove or influence search listings.
+
+For removal from Google Search, we recommend submitting a request directly through their official channels:
+🔹 Google Content Removal Tool (for outdated or personal content):https://support.google.com/websearch/troubleshooter/3111061
+🔹 Google Legal Removal Request (for issues involving privacy, defamation, copyright, etc.):https://support.google.com/legal/troubleshooter/1114905
+
+We hope this helps. If you have any further questions regarding content hosted with us, feel free to reach out.
+
+ 
+Regards,
+Abuse Mitigation Team
+PublicDomainRegistry

@@ -1,0 +1,60 @@
+CASE ID:  53684688
+Registered On: 
+From: PDR TOS 
+
+        To: luizakipper@gmail.com
+Hello Team,
+
+We have received a complaint that the domain name 'kippertranslation[.]com' is involved in phishing. The domain name has been compromised to impersonate AWS
+
+Here is a link that will assist in understanding more about Phishing: https://www.phishing[.]org/what-is-phishing
+
+Infected URL(s): hxxps://us-east-1[.]signin[.]aws[.]kippertranslation[.]com/
+
+
+Screenshot: https://snipboard.io/bQgOfS.jpg
+
+If the website is compromised, we request that you urgently remove the phishing content as it is against our AUP. The clause that prohibits this activity is mentioned below:
+
+=================================
+1. Prohibited Uses:
+a. No Illegal or Harmful Use – You may not use the Services to publish content or engage in activity that is harmful to others or illegal under applicable law, including without limitation in connection with any of the following illegal, harmful or fraudulent activities:
+xii. Phishing or engaging in identity theft.
+=================================
+
+Failure to remove the phishing content within 24 hours, will lead to a suspension of the services associated with the domain name ''. 
+
+Do let us know if you have any concerns.
+
+
+Regards,
+Abuse Mitigation Team
+PublicDomainRegistry
+
+reply
+We are currently investigating the reported domain name '____' and shall take necessary action as per our AUP .
+
+
+
+
+
+
+
+
+
+
+
+Hello Team, 
+ 
+This is in regards to our previous email. The allotted time-frame has elapsed and the Phishing content associated with the domain name '[DOMAIN NAME]', is still active, indicating that no actions are taken. The supporting evidence is provided below, as a confirmation. 
+ 
+Evidence:  https://snipboard.io/bQgOfS.jpg
+ 
+ 
+Hence, we are compelled to suspend the reported domain name. If you wish to have the services reinstated, please take down the phishing content and revert to us with confirmation. We shall verify and then reinstate the services associated with the domain name. 
+ 
+Do let us know if you have any further queries. 
+  
+Regards, 
+Abuse Mitigation Team 
+PublicDomainRegistry 

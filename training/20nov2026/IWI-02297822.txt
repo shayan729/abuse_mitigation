@@ -1,0 +1,22 @@
+IWI-02297822
+Registered On: 2023-12-08 
+
+suspend 
+
+Hello Team, 
+
+This is in regards to our previous email. We observe that the phishing URL, associated with the domain name 'varshawires[.]com' is still active, indicating that the necessary actions have not been taken. The supporting evidence is provided below, as a confirmation: 
+
+Evidence: https://urlscan.io/result/01a1f806-249d-742a-bf47-2a716fdb3d06/
+
+phishing URL:  hxxps://varshawires[.]com/review/jnora.html
+
+Thus, we are extending the time-frame and we request you to take down the phishing content, within the next 24 hours. Failure to which, will compel us to suspend (the reported domain name/the hosting services associated with the aforementioned domain name). 
+
+Feel free to contact us in case of any further queries.  
+
+
+Regards, 
+
+Abuse Mitigation Team 
+BigRock

@@ -1,0 +1,20 @@
+CASE ID: 53596690
+Registered On: 2026-10-30
+
+
+Hello Cheryl,
+We have received a complaint that the domain names "roblox-exp[.]com" and "roblox-exp[.]net" are involved in phishing. The domain names have been registered to impersonate Roblox
+Here is a link that will assist in understanding more about Phishing: https://www.phishing[.]org/what-is-phishing
+Infected URL's: hxxps://roblox-exp[.]com/ hxxps://roblox-exp[.]net/
+ 
+The following link is evidence of this domain name's involvement in phishing: 
+Screenshot: https://snipboard.io/Gfk3px.jpg
+Thus, we are compelled to suspend the domain name as such activities are against our AUP. The clause that prohibits this activity is mentioned below:
+================================= 
+1. Prohibited Uses: a. No Illegal or Harmful Use – You may not use the Services to publish content or engage in activity that is harmful to others or illegal under applicable law, including without limitation in connection with any of the following illegal, harmful or fraudulent activities: 
+xii. Phishing or engaging in identity theft 
+=================================
+Do let us know if you have any queries.
+
+Regards, 
+Abuse Mitigation Team 

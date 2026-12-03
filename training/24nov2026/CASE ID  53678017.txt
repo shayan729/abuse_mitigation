@@ -1,0 +1,48 @@
+CASE ID:  53678017
+Registered On: 2026-11-13
+
+Hello Team,
+ 
+We have received a complaint that the domain name {DOMAIN} is involved in the propagation of malware.
+ 
+Here is a link that will assist in understanding more about malware: https://en.wikipedia.org/wiki/Malware
+ 
+The following link is evidence of this domain name/site's involvement:
+ 
+1. Malicious URLs: 
+ hxxps://nodehealth-cdn[.]biz hxxps://metric-sync[.]biz 
+
+2. VirusTotal Verification URLs: 
+https://www.virustotal.com/gui/domain/static-assetcdn.buzz?nocache=1
+https://www.virustotal.com/gui/domain/metric-sync.biz
+https://www.virustotal.com/gui/domain/nodehealth-cdn.biz
+ 
+Please take corrective steps to remove such files and secure the website files from malware infections by following the given steps:
+ 
+1. Scan the local computer for dangerous applications using a decent antivirus and anti-spyware tool.
+2. Update software to the most recent version available from vendors/developers, and seek support/forums for any known vulnerabilities/fixes/workarounds.
+3. If using third party themes/templates/plugins, be sure they have secured themes, plugins, and templates.
+4. Update all scripts and open-source apps, as well as remove any unnecessary scripts and applications.
+ 
+The clause that prohibits this activity is mentioned below.
+ 
+AUP Reference:
+=================================
+1. Prohibited Uses:
+a. No Illegal or Harmful Use – You may not use the Services to publish content or engage in activity that is harmful to others or illegal under applicable law, including without limitation in connection with any of the following illegal, harmful or fraudulent activities:
+i. Disclosing private sensitive personal information about others;
+ii. Distributing malware or other malicious co
+xii. Phishing or engaging in identity theft
+=================================
+ 
+Thus, we are compelled to suspend the domain names.
+ 
+Do let us know if you have any queries.
+ 
+ 
+Regards,
+Abuse Mitigation Team
+{SIGNATURE}
+
+reply
+We have reviewed your complaint and, pursuant to our Terms of Service (TOS), have suspended the reported domain name. The suspension shall reflect within 4 to 6 hours.

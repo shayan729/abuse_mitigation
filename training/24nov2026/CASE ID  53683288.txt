@@ -1,0 +1,4 @@
+CASE ID:  53683288
+Registered On: 2026-11-09
+
+Real-Time Registrar, suspend domain in complisent and close case.

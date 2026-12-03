@@ -1,0 +1,29 @@
+IWI-02297776 
+Registered On: 2010-12-16
+
+
+Hello Team,
+
+Thank you for your response. We have reviewed your explanation and found it sufficient.
+
+Please note that consistent spamming activity was observed through the domain name 'seopanel[.]net'.
+
+To help prevent such activity from recurring, we recommend taking the following precautions:
+
+-Scan the machine used to access the concerned email account for any malware or suspicious activity.
+-Remove any saved passwords from browsers and applications.
+-Ensure that you are using a genuine and updated version of your email client (Thunderbird, Outlook, etc.).
+-Change the password of the concerned email account through your webmail login.
+-Avoid using support email accounts for sending product marketing or promotional material. Such communications should be sent through appropriate marketing    
+ email channels.
+
+We request you to take the necessary corrective measures to prevent any further spamming activity.
+
+Any recurrence of spamming activity may result in the domain being suspended.
+
+Feel free to reach out if you have any concerns or require further clarification.
+
+Regards,
+
+Abuse Mitigation Team
+PublicDomainRegistry 

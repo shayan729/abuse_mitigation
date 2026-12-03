@@ -1,0 +1,41 @@
+CASE ID:  53679300
+Registered On: 2026-05-26
+ From: PDR TOS 
+
+        To:  kfdefbnanqt34781@outlook.com
+
+        BCC:vipdomains@outlook.com 
+Hello Team,
+ 
+It has come to our attention that the domain name 'amianpetlife(.)shop' is displaying “Personally Identifiable Information” (PII) of the individual Riley Raymond Baddack on the below mention URL.
+ 
+Evidence: https://snipboard.io/t1sPYr.jpg
+ 
+Reported URL: https://amianpetlife.shop/pages/about-us
+https://amianpetlife.shop/policies/shipping-policy
+https://amianpetlife.shop/policies/contact-information
+https://amianpetlife.shop/policies/privacy-policy
+https://amianpetlife.shop/policies/legal-notice
+https://amianpetlife.shop/
+ 
+The information pertains to the individuals name and other details. Please note that the display of PII without permission from the individual is a violation of the following section within our AUP mentioned below:
+ 
+======================================================================
+1. Prohibited Uses:
+    1. No Illegal or Harmful Use – You may not use the Services to publish content or engage in activity that is harmful to others or illegal under applicable law, including without limitation in connection with any of the following illegal, harmful or fraudulent activities:
+        1. Disclosing private sensitive personal information about others;
+======================================================================
+ 
+If you find this to be incorrect, you requested to send us proof that you have the said individuals permission to display their name and other details. If you are unable to provide the requested proof, then kindly remove the PII content.
+ 
+Please make sure to take the required action within the next 24 hours failing which we will be compelled to suspend services to the domain name.
+ 
+We look forward to your urgent response and cooperation in this matter.
+ 
+ 
+Regards,
+Abuse Mitigation Team
+PublicDomainRegistry
+
+reply
+We are currently investigating the reported domain name 'amianpetlife(.)shop' and shall take necessary action as per our AUP .

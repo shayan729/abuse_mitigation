@@ -1,0 +1,32 @@
+CASE ID: 53641816
+Registered On: 2024-07-16
+
+Hello Team, (Gambling Template)
+
+ We have received a complaint that the domain name 'yepezcorp[.]store' is involved in promotion of gambling services and is attempting fraud.
+ The supporting evidence is provided below.
+
+ Screenshot: https://snipboard.io/G2tXzC.jpg
+
+ The relevant clause from the AUP is attached here, for your reference:
+
+ AUP Reference:
+ =================================
+ 1. Prohibited Uses:
+ a. No Illegal or Harmful Use – You may not use the Services to publish content or engage in activity that is harmful to others or illegal under applicable law, including without limitation in connection with any of the following illegal, harmful or fraudulent activities:
+ viii. Hosting or linking to a website intended to deceive the public including, but not limited to sites listed at aa419.org & escrow-fraud.com;
+ v. Gambling;
+ x. Infringing upon the Intellectual Property Rights of Others. This includes, but is not limited to, the unauthorized copying or distribution of movies, music, books, photographs, software/warez, or any other copyrighted work.
+ xi. Money laundering;
+ xii. Phishing or engaging in identity theft; and
+ =================================
+ Hence we are compelled to suspend the domain name.
+
+ Feel free to contact us in case of any queries.
+
+ Regards,
+ Abuse Mitigation Team
+ PublicDomainRegistry
+
+reply
+We have reviewed your complaint and, pursuant to our Terms of Service (TOS), have suspended the reported domain name. The suspension shall reflect within 4 to 6 hours.

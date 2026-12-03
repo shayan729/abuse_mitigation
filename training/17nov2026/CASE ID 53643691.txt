@@ -1,0 +1,41 @@
+CASE ID: 53643691
+Registered On: 2021-06-21
+
+Hello ______(Malware Template),
+ 
+Please be informed that the domain name 'brambles13[.]co[.]uk', is involved in malware propagation, Protected Web Shell.. The links listed below have been discovered and must be removed from the hosting package. 
+Here is a link that will assist in understanding more about malware: https://en.wikipedia.org/wiki/Malware
+ 
+The following link is evidence of this domain name/site's involvement:
+ 
+1.Malicious URLs:
+hxxps://brambles13[.]co[.]uk/goods.php
+hxxp://www[.]brambles13[.]co[.]uk/goods.php
+hxxps://mail[.]brambles13[.]co[.]uk/item.php
+hxxps://mail[.]brambles13[.]co[.]uk/goods.php
+hxxps://mail[.]brambles13[.]co[.]uk/product.php
+hxxps://mail[.]brambles13[.]co[.]uk/wp-log1n.php
+ 
+2.Screenshot:https://snipboard.io/lW6d5t.jpg
+ 
+The clause that prohibits this activity is mentioned below.
+ 
+AUP Reference:
+=================================
+1. Prohibited Uses:
+a. No Illegal or Harmful Use – You may not use the Services to publish content or engage in activity that is harmful to others or illegal under applicable law, including without limitation in connection with any of the following illegal, harmful or fraudulent activities:
+i.Disclosing private sensitive personal information about others;
+ii.Distributing malware or other malicious code;
+xii.Phishing or engaging in identity theft
+=================================
+ 
+Please respond with a confirmation within 24 hours once remedial steps have been completed. Failure to respond within the given time-frame will result in the suspension of the domain name.
+ 
+Do let us know if you have any queries.
+ 
+ 
+Regards,
+Abuse Mitigation Team
+
+reply
+We are currently investigating the reported domain name 'brambles13[.]co[.]uk' and shall take necessary action as per our AUP .
