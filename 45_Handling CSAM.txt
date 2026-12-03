@@ -1,0 +1,44 @@
+Handling CSAM
+=============
+
+Child Sexual Abuse Material (CSAM), Escort Services, and Adult Content
+
+Child Sexual Abuse Material (CSAM) refers to any illegal or abusive content that involves minors. The discovery of CSAM on a domain necessitates immediate suspension action.
+
+Immediate actions:
+1. Evidence Preservation: All evidence must be stored locally, nevr to pasted or shared on internal tools such as private in or any snipping tools.
+
+Notification to Registrant: When notifying the registrant of the domain suspension, it is crucial to avoid using explicit terms related to CSAM. Instead, the notification should refer to a "serious violation of the Acceptable Use Policy (AUP)." and NO images or evidence should be shared with the registrant while notifying.
+
+Domain Suspension: Upon identifying a domain hosting CSAM, the domain must be suspended immediately. This action is very important to prevent further distribution of the abusive content and to protect potential victims.
+
+Consultation with Senior: In cases involving old or potentially compromised domains, it is imperative to consult with a senior team member before taking any further action. This consultation ensures that the appropriate steps are taken, considering the specific circumstances of the case.
+Reporting Procedures after suspension:
+
+NCMEC CyberTipline: The case must be reported immediately via the National Center for Missing and Exploited Children (NCMEC) CyberTipline webiste. This is a critical step in ensuring that law enforcement and child protection agencies are aware of the CSAM and can take appropriate action. ( https://report.cybertip.org/ )
+
+Tracker Logging: After reporting the case to the NCMEC CyberTipline, it is essential to log the acknowledgement case ID screenshot which we get in the final page and all relevant domain details in the CSAM tracker sheet. This documentation serves as a record of the actions taken and provides a reference for future audits or investigation
+.DE Domains:
+For domains with the ".DE" TLD extension, the following additional steps should be taken:
+
+Mark as Deleted: While suspending the domain, the term "Deleted" should be used instead of suspended in the templates, as we are going to delete the domain.
+
+Log Details: All domain details related to the suspension of .de domains should be logged in .DE tracker sheet.
+Escort Services
+Websites that offer or arrange escort services should be suspended upon detection. This
+action aligns with compliance and safety standards, as such services often involve legal and
+ethical concerns.
+Immediate Actions:
+
+Domain Suspension: Upon identifying a domain offering or arranging escort services, the domain must be suspended.
+
+Documentation: Screenshot the evidence and store locally OR put it in the “Notes“ section of IWI by giving the title as evidence and paste the image via our internal Tool (Privatebin link),
+
+DO NOT use any online internet pastebin’s for pasting the evidence.
+
+DO NOT share any screenshots with the registrant while notifying. The handling of domains hosting escort content varies depending on the regional regulations and the domain's access settings. 
+India: In India, domains hosting adult content are not allowed and should be suspended immediately upon detection. 
+Other Countries: CSAM Handling and Reporting Process Identify if CSAM content is on the Domain Log Case Details on sheet Notify Registrant without any images Preserve Evidence locally ONLY Report on NCMEC Website Suspend Domain Immediately In countries where adult content is legal, the following steps should be taken:
+Check Registrant and Site's Regional Access Settings: Verify the registrant's location and the site's regional access settings. If the site restricts access to regions where adult content is legal (check on google first if the content is legal on that country)
+Do Not Suspend if Limited to Lawful Areas: If the site's access is limited to lawful areas, do not suspend the domain as we have to either ask them to remove the content as it violates our AUP or transfer-out the domain name.
+Verification with Senior: If there is any uncertainty regarding the legality or appropriateness of the adult content, consult with a senior team member before taking any action.

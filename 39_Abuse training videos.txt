@@ -1,0 +1,157 @@
+Abuse training videos
+=====================
+
+1. Types of Abuse
+
+The following types of abuse may be reported or identified during domain investigations:
+
+Scam
+
+Copyright infringement
+
+Phishing
+
+WHOIS inaccuracy
+
+AUP (Acceptable Use Policy) violation
+
+Spamming
+
+Rogue pharmaceuticals
+
+Child Sexual Abuse Material (CSAM)
+
+Controlled substances
+
+Malware
+
+Counterfeiting2. Domain Investigation GuidelinesNewly Registered Domains
+
+Domains registered less than a year ago should be reviewed for the following suspicious indicators:
+
+Registered within the last 12 months.
+
+Suspicious domain nomenclature.
+
+Similarity to established brands or trademarks.
+
+Gibberish or randomly generated domain names.
+
+Important: Concrete evidence of abuse must be collected before suspending a domain.Domains Older Than a Year
+
+For domains registered more than a year ago:
+
+Request relevant documents to validate the legitimacy of the business.
+
+Verify business registration numbers and other submitted details through publicly available online sources.
+
+If the domain owner fails to provide the requested documentation or does not comply with the verification process, consider suspending the domain.Documentation and Suspension Process
+
+A domain may be suspended immediately if there is conclusive evidence of abuse that warrants immediate action.
+
+However, in most cases, the domain owner will be given 24 hours to submit supporting documentation and proof of legitimacy.
+
+The required documents will vary depending on the type of abuse being investigated.3. Applications and Tools
+
+- CompliSent4. MalwareDefinition
+
+Malware refers to any software intentionally designed to disrupt, damage, or gain unauthorized access to computer systems, networks, or devices.
+
+There are several types of malware, including:
+
+Viruses
+
+Ransomware
+
+Spyware
+
+Trojans
+
+Worms
+
+These malicious programs are typically designed to steal sensitive information, compromise systems, or disrupt normal device operations.Important Safety Precaution
+
+Never attempt to open or directly access a domain or URL reported for malware using your personal browser.
+
+Doing so may trigger a malicious payload, potentially infecting your system, compromising files, or causing you to lose access to your device.Commonly Used Blacklists and Investigation Tools
+
+Spamhaus
+
+VirusTotal
+
+URLScan
+
+URLhaus5. Scam WebsitesCommon Indicators of Scam Websites
+
+Look for the following indicators when investigating potentially fraudulent websites:
+
+Products or services offered at unusually low prices or with unrealistic rewards.
+
+Missing disclaimers, terms and conditions, or other essential business information.
+
+Slight variations in domain names that resemble legitimate brands or businesses.
+
+Phone numbers prominently displayed as a primary means of contact, particularly when associated with suspicious claims or offers.6. Fake Tech Support ScamsKey Indicators
+
+When investigating potential fake tech-support scams, look for the following indicators:
+
+1. Fake Security Warnings: Check whether the website displays fake security warnings or virus alerts designed to frighten users into believing their devices have been compromised.
+
+2. Brand Impersonation: Look for impersonation of well-known technology companies or security vendors, such as Microsoft, Apple, Norton, McAfee, or other reputable brands.
+
+3. Suspicious Domain Names: Review the domain name for signs of typosquatting or misleading terms such as support, helpdesk, security, and antivirus, which may be intended to create a false sense of legitimacy.
+
+4. Suspicious Contact Numbers: Verify whether the website prominently displays phone numbers encouraging visitors to call for immediate technical assistance.
+
+5. Remote Access Software: Check whether users are instructed to download remote access applications, such as AnyDesk, TeamViewer, or similar tools, which scammers may use to gain control of victims' devices.
+
+6. High-Pressure Tactics: Watch for urgent pop-up messages, countdown timers, or warnings claiming that the computer will be locked or damaged unless immediate action is taken.
+
+7. Fake Trust Indicators: Review the website for fake customer testimonials, fabricated certifications, or unauthorized trust badges used to establish credibility.
+
+8. Domain Registration Details: Check the domain's registration information, including its registration date and history. Newly registered domains may be associated with fraudulent campaigns and warrant additional scrutiny.
+
+9. Evidence Collection: Collect and preserve all available evidence, including screenshots, URLs, complaint details, and any supporting documentation submitted by the complainant.
+
+A rogue pharmacy is an online pharmacy that sells prescription medicines without requiring a valid prescription
+Rogue pharmacy cases involve only pharmaceutical products or medicines. They do not include illegal narcotics or controlled substances.
+For older domains, we first provide the registrant with an opportunity to demonstrate that the business is operating lawfully by requesting supporting documentation.
+The required documents include:
+
+A valid license authorizing the operation of a pharmacy or online pharmacy, where applicable. Any required import, export, or pharmaceutical distribution licenses for the medicines being sold. Proof of authorization from the appropriate pharmaceutical or healthcare regulatory authority in the country Proof of legal business incorporation or business registration.
+
+Controlled Substances
+
+These are Schedule I drugs that include substances like heroin, LSD, MDMA, and marijuana, and are tightly controlled under federal law, with limited exceptions for research.
+
+Key Indicators:
+
+The sale of narcotics or other controlled substances
+
+Anonymous or difficult-to-trace payment methods, such as cryptocurrency-only payments
+
+International shipping of regulated drugs such as marijuana without any legal or regulatory restrictions
+Adult Content:
+Notable points:
+If the registrant is based in a country where adult content is legally allowed to be displayed online, the domain may be permitted to operate.
+Howevez, if the registrant is from a country where the law prohibits adult content, we must take appropriate action against the domain.
+Here's how to approach them:
+
+If we are the hosting provider:
+We contact the domain owner or hosting package owner and request the removal of the reported content.
+
+If we are not the hosting provider:
+We inform the complainant that they need to contact the hosting provider directly for expedited removal of the content.
+
+ui domain ip for hosting in putty
+domlist
+host ipadd
+
+abusetool
+retail:                                                                                                                                                          bigrock, bluehost, hostgator, speedhost
+
+Powerpartner reseller
+supportnation
+
+hostgator mexico: notfy directly to the customer.
+Endurance latm: pwerpartner.

@@ -1,0 +1,19 @@
+24 hrs Phishing Template
+========================
+
+Hello Team (24 hrs Phishing Template)
+We have received a complaint that the domain name '______[.]__' is involved in phishing. The domain name has been compromised to impersonate ______
+Here is a link that will assist in understanding more about Phishing: https://www.phishing[.]org/what-is-phishig
+Infected URL's:
+Screenshot: {LINKS}
+If the website is compromised, we request that you urgently remove the phishing content as it is against our AUP. The clause that prohibits this activity is mentioned below:
+================================= 
+1. Prohibited Uses: a. No Illegal or Harmful Use – You may not use the Services to publish content or engage in activity that is harmful to others or illegal under applicable law, including without limitation in connection with any of the following illegal, harmful or fraudulent activities: 
+xii. Phishing or engaging in identity theft.
+=================================
+Failure to remove the phishing content within 24 hours, will lead to a suspension of the services associated with the domain name.
+ 
+Do let us know if you have any concerns.
+
+Regards, 
+Abuse Mitigation Team

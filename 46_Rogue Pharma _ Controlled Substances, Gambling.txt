@@ -1,0 +1,58 @@
+Rogue Pharma | Controlled Substances, Gambling
+==============================================
+
+Abuse Types and Handling Guidelines1. Rogue Pharmaceuticals
+Intentional Cases:
+
+Immediate domain suspension.
+Unintentional Cases:
+
+The domain owner will be given 24 hours to provide legitimate supporting documentation before the domain is suspended.Common Pharmaceutical Products (Steroids, Viagra, etc.)
+
+Domains registered within the last 2–3 years: Immediate suspension.
+
+Domains older than 3 years: Request supporting documentation before taking any suspension action.
+Exception: IndiaMART Resellers
+
+Always request supporting documentation, regardless of the domain's age.
+
+Do not directly suspend domains associated with IndiaMART resellers.Required Documentation
+
+Purpose of Registration: A clear statement outlining the purpose of the domain registration and its intended use for online pharmaceutical sales.
+
+Proof of Incorporation: Official documentation demonstrating the legal incorporation of the business entity.
+
+Proof of Affiliation with a Medical Council: Evidence of affiliation or registration with the relevant medical council or regulatory body in the jurisdiction where the business operates.
+
+Import/Export License for Online Pharmaceutical Sales: A valid import/export license specifically authorizing online pharmaceutical sales. Premises licenses (licenses issued for physical pharmacies) are not considered valid for online operations.US-Based Cases
+For websites operating in the United States, the following checks should be performed:
+
+LegitScript Verification: Use LegitScript, a third-party verification service, to assess the legitimacy of the online pharmacy.
+
+Evidence of a Non-Resolving Domain: If the domain is not resolving (i.e., the website is inaccessible), provide evidence confirming this. This helps establish that the domain is not actively being used for illegal pharmaceutical sales.2. Controlled Substances
+Examples include weed, ecstasy, HGH, HCG, marijuana, and methamphetamine.
+Handling Guidelines:
+
+Direct Suspension (Illegal States): If the website operates from a state where the sale of the controlled substance is illegal, the domain must be suspended immediately.
+
+Registrant Details and Website Jurisdiction: Carefully examine the registrant details and the website's jurisdiction to determine whether the operation is legal.
+
+No Documentation Required: Do not request supporting documentation for controlled substances, as verifying their legitimacy may not be feasible due to their inherent illegality or regulatory complexity. The focus should be on identifying and suspending websites that are clearly violating applicable laws.3. Unauthorized Gambling
+Examples include online casinos, sports betting platforms, and lottery services operating without the required legal authorization or licenses.Intentional Cases
+
+Immediate domain suspension.
+
+No prior warning or grace period is permitted.Gambling Content on the Main Domain (Domains Older Than 1 Year)
+The domain owner will be given 24 hours to take the following actions:
+
+Remove all gambling-related content that violates the Acceptable Use Policy (AUP) from the domain.
+
+Transfer the domain name to another registrar.
+Failure to comply within the 24-hour timeframe will result in domain suspension.
+AUP Violation: Unauthorized gambling content hosted on a domain constitutes a violation of our Acceptable Use Policy (AUP).Gambling Content on a Subdomain
+This applies when gambling-related content is hosted exclusively on a subdomain, while the main domain hosts legitimate content.
+Handling Guidelines:
+
+Raise a Phishing Case: Raise a phishing case instead of a gambling case, as gambling content appearing on a subdomain of an otherwise legitimate website may indicate a compromise or unauthorized use of the subdomain.
+
+Subdomain Content Removal: Require the domain owner to remove the compromised or unauthorized gambling content from the affected subdomain.

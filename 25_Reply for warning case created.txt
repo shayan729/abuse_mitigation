@@ -1,0 +1,13 @@
+Reply for warning case created
+==============================
+
+Hello Team (If warning case created),
+ 
+Thank you for bringing this to our notice. We have taken steps to prevent such instances in the future.
+If you believe that the spamming activity is still active and persistent, we request you to provide us with the recent email headers with the mail body, a short tutorial on how to obtain email headers can be found at https://mxtoolbox.com/Public/Content/EmailHeaders/
+Do let us know if you have any queries.
+ 
+ 
+Regards, 
+Abuse Mitigation Team 
+PublicDomainRegistry

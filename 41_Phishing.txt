@@ -1,0 +1,14 @@
+Phishing
+========
+
+Phishing Scenarios:
+• Compromised Domains: If an older domain is found to be hosting phishing content via
+subdomains, it's usually treated as a compromised domain. The owner receives a 24-hour
+notice to clean up the site.
+• Recently Registered Domains: If a newly registered domain is involved in phishing, it's
+considered intentional abuse and is immediately suspended.
+• Unauthorized Redirection: Phishing can also occur when a domain is hijacked and
+redirected to a malicious site without the owner's consent.
+
+Verify phishing URLs: use VPN or proxy in the case if the URL is geo-masked or blocked.
+Try with different locations, VPN clients and user agents (andriod/IOS). Request screenshots from the reporter.

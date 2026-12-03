@@ -1,0 +1,1100 @@
+Training
+========
+
+1. Domain FundamentalsKey Terms
+
+FQDN (Fully Qualified Domain Name): A complete domain name that includes the hostname, domain name, and top-level domain (TLD). Example: www.xyz.com.
+
+Generic Top-Level Domain (gTLD): Examples include .com, .org, and .net. These are generally accessible to registrants worldwide. Registration periods typically range from 1 to 10 years.
+
+Country Code Top-Level Domain (ccTLD): A domain extension associated with a specific country or territory. Registration requirements vary depending on the relevant registry or regional authority.
+
+ICANN (Internet Corporation for Assigned Names and Numbers): Coordinates the global domain name system, develops policies, and oversees aspects of the domain name industry. It also facilitates certain dispute-resolution processes.
+
+Registry: The organization responsible for managing a particular TLD and maintaining its domain registration database.
+
+Registrar: An organization authorized to register domain names through a registry. Examples include GoDaddy and ResellerClub.
+
+Registrant: The individual or organization that registers a domain for its use.
+
+Reseller: An entity that resells domain registration and other services to customers. ResellerClub offers white-labeling options for resellers.
+Refund requests: Refund requests are facilitated within one week.Reseller and Customer Account Activation
+
+A reseller must sign up first, obtain access, and add the minimum required funds to activate the reseller account.
+
+The minimum amount required to activate a reseller account is INR 1,500.
+
+A BOTS customer does not need to sign up beforehand. The customer can purchase the product directly and create an account during checkout.Types of Transactions
+
+Receipt: Proof of funds added to the account.
+
+Invoice: A record of a purchase or renewal.
+
+Credit Note: A record of money returned to the reseller.
+
+Debit Note: A record of funds withdrawn from the wallet.
+
+Total Receipt: The cumulative amount associated with funds added to the wallet. Withdrawals affect the displayed total.2. Domain LifecycleDomain Lifecycle Stages
+
+Add Grace Period: 4 days. A full refund is available, subject to a USD 1 charge.
+
+Renewal Grace Period: 36 days. The domain can be renewed at the normal renewal price.
+
+Queued for Deletion: 6 days. The domain may be available for backordering. The normal renewal fee applies where renewal is still permitted.
+
+Redemption or Restoration Period: 30 days. The domain can be restored by paying an additional restoration fee.
+
+Pending Deletion Period: 5–7 days. No action can be taken to restore the domain. The registry will delete it, after which it becomes available for registration again.RAA Verification
+
+RAA verification is required for gTLDs but not for ccTLDs, according to the current internal process.
+
+The registrant must verify their email address within 15 days of registering a domain.
+
+If verification is not completed within this period, the domain will be suspended.
+
+Verification can still be completed after suspension. However, while the domain is suspended, the domain and its website will not be accessible.
+
+RAA verification generally needs to be completed only once. A verified email address can be used to register multiple domains.
+
+The RAA verification email is sent by the registrar. In our case, ResellerClub (PDR) sends these emails and may use reseller-specific email branding or spoofing.
+
+Email spoofing is not permitted when the registrant uses a Gmail account or another account for which spoofing is prohibited. In such cases, a manual email must be sent.3. IRTP (Inter-Registrar Transfer Policy)Overview
+IRTP governs certain changes to domain registrant information and the associated verification and approval process. A change of registrant may trigger confirmation and approval emails.
+The policy applies to changes within the same registrar as described in our internal process.When Is IRTP Triggered?
+IRTP is triggered when any of the following registrant details are modified:
+
+Registrant name
+
+Registrant company name
+
+Registrant email address
+The relevant confirmation or approval emails are sent to the losing and gaining registrants before the IRTP action is finalized.IRTP Designated Agent (DA)
+
+Designated Agent (DA) is an option used when the losing registrant cannot access their email inbox or cannot approve the change themselves.
+
+When this option is used, a mandatory transfer lock applies.
+
+The IRTP URL is valid for 60 days.4. Domain Status Codes (EPP)
+EPP stands for Extensible Provisioning Protocol. EPP status codes indicate the status of a domain registration and can be checked through WHOIS or RDAP services.Client Locks
+
+clientTransferProhibited: A registrar-level lock that prevents the domain from being transferred. The domain can still be renewed, updated, and deleted, subject to other restrictions.
+
+clientRenewProhibited: A registrar-level lock that prevents the domain from being renewed. The domain can still be transferred, updated, and deleted, subject to other restrictions.
+
+clientUpdateProhibited: A registrar-level lock that prevents the domain's contact details and WHOIS information from being updated. The domain can still be renewed, transferred, and deleted, subject to other restrictions.
+
+clientDeleteProhibited: A registrar-level lock that prevents the domain from being deleted. The domain can still be transferred, renewed, and updated, subject to other restrictions.
+
+clientHold: A registrar-level status that suspends DNS resolution for the domain.Who Can Apply a Client Lock?
+A client lock can be applied by the registrar, reseller, or customer, depending on the lock type and available permissions.Possible Reasons for Registrar-Level Domain Suspension
+A. Abuse Mitigation
+
+The domain has been suspended by the Abuse Mitigation team.
+B. Risk Mitigation
+
+Transaction-related issues
+
+Chargebacks
+C. Non-Payment
+
+Automatic or system-generated suspension due to an unpaid invoice.Server Locks
+
+serverTransferProhibited: A registry-level lock that prevents the domain from being transferred. The domain may still be renewed, updated, and deleted, subject to other restrictions.
+
+serverRenewProhibited: A registry-level lock that prevents the domain from being renewed. The domain may still be transferred, updated, and deleted, subject to other restrictions.
+
+serverUpdateProhibited: A registry-level lock that prevents the domain's contact details and WHOIS information from being updated. The domain may still be renewed, transferred, and deleted, subject to other restrictions.
+
+serverDeleteProhibited: A registry-level lock that prevents the domain from being deleted. The domain may still be transferred, renewed, and updated, subject to other restrictions.
+
+serverHold: A registry-level status that suspends DNS resolution for the domain.
+Escalation: Contact the Abuse team if a domain has a server-level lock or hold. According to the internal process, domains under the .cn, .eu, .uk, and Radix registries are not escalated to the Abuse team.Other EPP Status Codes
+
+addPeriod: The grace period following domain registration. If the registrar deletes the domain during this period, the registry may credit the registrar for the registration cost.
+
+renewPeriod / autoRenewPeriod: A grace period following domain renewal. If the registrar deletes the domain during this period, the registry may credit the registrar for the renewal cost, subject to registry rules.
+
+redemptionPeriod: Indicates that the registrar has requested deletion of the domain. The domain typically remains in this status for 30 days. If it is not restored, it subsequently enters the pending deletion period.
+
+pendingDelete: Indicates that the domain has completed the redemption period without being restored. It typically remains in this status for another five days before being deleted and made available for registration.
+
+pendingRenew: Indicates that a domain renewal request has been received and is being processed.
+
+pendingRestore: Indicates that the registrar has requested restoration of a domain from the redemption period. The registry typically allows seven days for the registrar to confirm the restoration request. If confirmation is not provided, the domain returns to redemptionPeriod.
+
+inactive: Indicates that the domain has no delegated nameservers. The domain is not active in DNS and will not resolve.
+
+ok: Indicates that the domain has no pending operations or prohibitions. Normal domain management operations are generally permitted.
+
+pendingTransfer: Indicates that a domain transfer request has been received and is being processed.5. GDPR Protection
+
+GDPR Protection is a free service.
+
+According to the internal policy, GDPR Protection is available only to EU citizens or residents.
+
+If any domain contact contains an address in the EU, the domain may qualify for GDPR protection.
+
+Enabling GDPR Protection masks the domain's contact details.
+
+Disabling GDPR Protection makes the contact details visible, subject to applicable registry rules.
+
+It may take approximately 24 hours for contact details to be masked or displayed globally.
+
+GDPR Protection and Privacy Protection cannot be used simultaneously.
+
+When GDPR Protection is disabled, an authorization email is sent to the registrant's email address.
+
+The registrant has five days to authorize the request. GDPR Protection is disabled only after the required verification is completed.6. Move ServicesInformation Required
+
+Domain name or Order ID to be moved
+
+Reseller ID of the client who contacted us through chat
+
+Customer ID where the order is currently located
+
+Customer ID where the order needs to be moved
+
+Reseller ID of the client whose Support PIN has been verifiedMove Services Rules
+
+Move Services can be used only to move orders within the same registrar.
+
+All orders associated with the domain will be moved.
+
+Inactive, expired, and suspended orders cannot be moved. Domains in the Renewal Grace Period are the stated exception.
+
+If a previous action is stuck or pending, the domain cannot be moved until that action has been processed.
+
+The Move Services action can be initiated from the reseller or customer account where the domain is currently located.
+
+Orders with pending customer invoices cannot be moved. The customer's pending invoice must be cancelled and treated as bad debt before the order is moved, in accordance with internal policy.
+
+If the domain has an incorrect ZIP code, the order cannot be moved. Correct the ZIP code by updating the domain's contact details first.
+
+A domain cannot be moved during the four-day money-back grace period.
+
+Move Services is free, and the domain is moved instantly.7. Domain Transfers7.1. What Is a Domain Transfer?
+A domain transfer is the process of moving a domain from one registrar to another.
+
+Transfer In: The domain moves to us, the gaining registrar.
+
+Transfer Out: The domain moves away from us, the losing registrar.7.2. Requirements for a Domain Transfer
+
+The losing registrar must unlock the domain and provide the EPP/transfer code, also known as the domain secret or AuthInfo code.
+
+The domain's EPP status must permit the transfer. A clientTransferProhibited status indicates that a transfer lock is in place.7.3. Roles of the Registrars
+
+Losing Registrar: Unlocks the domain and provides the transfer code.
+
+Gaining Registrar: Accepts the transfer request, collects payment, and processes the transfer.7.4. Domain Transfer In and OutTransfer In
+
+Submit the domain name and transfer code through the Supersite.
+
+Select the relevant customer account.
+
+Complete the payment.
+
+Monitor the transfer status until completion.Transfer Out
+
+Disable Theft Protection, where applicable.
+
+Check the domain's WHOIS/EPP status.
+
+Provide the transfer code to the customer.
+
+Ask the customer to initiate the transfer with the gaining registrar.7.5. Why Is a Domain Locked?
+Domains may be subject to mandatory transfer restrictions within 60 days of:
+
+Initial registration
+
+A previous inter-registrar transfer
+
+Certain registrant contact changes governed by IRTP
+Other possible causes include Theft Protection, reseller-level locks, and domain suspension.7.6. How to Resolve clientTransferProhibited
+
+Check the domain's registration date and transfer history.
+
+Check whether an IRTP-triggered contact change has resulted in a mandatory lock.
+
+Check for reseller-level locks and domain suspension.
+
+Disable Theft Protection or the reseller lock, where applicable.
+
+If a mandatory 60-day lock applies, explain when it is expected to expire. Such locks cannot be removed manually.7.7. Stages of Transfer In
+
+Awaiting Auth Info: The registry or transfer system validates the EPP code and domain status. An incorrect or missing code, or a locked domain, can prevent the transfer from proceeding.
+
+Transfer Waiting for Losing Registrar's Approval: The domain typically shows pendingTransfer and the transfer generally completes within 5–7 days, unless the losing registrar takes action that affects the process.7.8. Transfer Payment and Renewal
+
+Transfer fees are held in Locked Funds until the transfer succeeds or fails.
+
+A successful transfer generally adds one year to the domain's registration period, subject to registry rules and exceptions.7.9. Expediting a TransferTransfer In
+Contact the losing registrar and ask them to approve or release the transfer, where applicable. As the gaining registrar, we cannot directly expedite the transfer.Transfer Out
+
+Transfers involving active or soon-to-expire domains cannot be expedited under the stated internal process.
+
+Expired domains may be escalated to Raiders after customer and domain validation.
+
+Manual approval typically takes 4–6 hours.7.10. Fraud Prevention
+
+Verify that the order belongs to the reseller account of the person contacting Support.
+
+Obtain MOD approval before assisting with Move Services, internal transfers, or the expediting of transfers for expired domains.7.11. Cancelling a TransferTransfer In
+
+Cancel the transfer through the Order Overview Page before the transfer begins.
+
+Once the domain enters pendingTransfer, the registrant may need to reject the request or contact the losing registrar.Transfer Out
+
+If WHOIS shows pendingTransfer, cancel the transfer through the LogicBoxes support account.
+
+Otherwise, ask the customer to contact the gaining registrar.7.12. Losing One Year of Renewal
+
+A transfer generally adds one year to the domain's registration period.
+
+However, transferring an expired domain within 45 days of renewing it may result in the loss of that additional year.
+
+The customer should contact the losing registrar regarding any applicable renewal refund. The losing registrar may be unable to provide a refund.7.13. Internal Domain Transfers
+
+Domains can be moved between different reseller accounts or platforms, such as ResellerClub and LogicBoxes, using the standard transfer process.
+
+Confirm the relevant account Support PINs and obtain MOD approval before assisting with internal transfers.7.14. Move Services vs. Domain Transfer
+
+Move Services: Moves a domain between accounts under the same registrar. The process is generally instant and free.
+
+Standard Domain Transfer: Moves a domain between registrars, requires a transfer code and fee, and generally takes 5–7 days.
+Offer both options when applicable.7.15. Additional Transfer Guidelines
+The transfer process described above applies to gTLDs. The process for ccTLDs may differ. Refer to the KB for the relevant ccTLD for its specific transfer requirements.
+
+The losing registrar unlocks the domain and provides the transfer code.
+
+Transfer In requests are submitted through the gaining registrar's panel.
+
+Transfer fees are paid to the gaining registrar.
+
+Transfer approval emails are no longer sent to the domain's administrative contact under the stated process.
+
+Once a transfer request is submitted, the registry or transfer system validates the EPP code and the domain's EPP status.Common Transfer Statuses and Actions
+
+Action Waiting for the Domain to Be Unlocked: Ask the customer to contact the losing registrar to unlock the domain.
+
+Action Waiting for Domain Secret: Ask the customer to contact the losing registrar to obtain the correct EPP code.
+
+Transfer Waiting for Losing Registrar's Approval: Ask the customer to allow 5–7 days for the transfer to complete.
+
+pendingTransfer: Ask the customer to allow 5–7 days for the transfer to complete.Transfer Renewal Restrictions
+
+If a domain is already registered or renewed for the maximum period of 10 years, an additional year will not be added when the transfer completes.
+
+While a domain is in pendingTransfer, it cannot be renewed, and its nameservers and contact details cannot be updated.
+
+Other actions may also be restricted during this period.
+
+Attempting to modify the domain may produce an error stating: Object Status Prohibits Operation.8. Privacy Protection8.1. What Is Privacy Protection?
+Privacy Protection is a paid add-on that masks a domain owner's contact details in WHOIS by displaying generic contact information instead.
+It helps reduce unsolicited emails, calls, and messages by concealing personal contact information.8.2. Benefits and Availability
+
+Privacy Protection is a paid service that can be purchased during domain registration or afterward.
+
+It is supported for gTLDs but is not supported by our service for ccTLDs such as .in.8.3. How to Purchase Privacy Protection
+
+During registration: Add Privacy Protection through the Express Cart or Supersite.
+
+For existing domains: Go to Control Panel → Order Information → Privacy Protection → Buy Privacy.
+
+Privacy Protection can be purchased only through the domain's current registrar or provider.8.4. Pricing and Renewal
+
+Resellers can view their cost price and configure selling prices under Settings → Manage Products & Pricing → Domain Registration → Add-on Services → Privacy Protection.
+
+The service is purchased until the domain's expiration date, with pro-rata pricing.
+
+Privacy Protection can be renewed along with the domain.8.5. Enabling or Disabling Privacy Protection
+
+Enable or disable the service through Order Overview Page → Domain Registration → Privacy Protection.
+
+Changes to WHOIS contact details may take up to 24 hours to appear globally.8.6. Refund Policy
+
+Privacy Protection does not have an independent money-back period.
+
+If the domain is deleted within its four-day money-back grace period, the Privacy Protection fee is refunded.
+
+Otherwise, no refund is provided.8.7. Registrar Restrictions
+
+Privacy Protection cannot be purchased through us for domains registered with another provider, such as GoDaddy.
+
+Customers must contact their current registrar to purchase the service.8.8. Privacy Protection for .in Domains
+
+Our Privacy Protection service does not support ccTLDs, including .in.
+
+If contact details for a .in domain are hidden in WHOIS, this is generally due to the registry's RDDS service rather than our Privacy Protection service.
+
+Refer the customer to the relevant registry for further information.8.9. GDPR Protection vs. Privacy Protection
+
+GDPR Protection and Privacy Protection cannot operate simultaneously because both mask contact details.
+
+According to the stated internal process, GDPR Protection is enabled by default.
+
+Enabling Privacy Protection disables GDPR Protection.
+
+Disabling Privacy Protection automatically re-enables GDPR Protection, where applicable.8.10. Domain Expiration and Privacy Protection
+
+If Privacy Protection is disabled before the domain expires, contact details become visible after the change propagates.
+
+If Privacy Protection remains enabled through expiration, protection may continue after expiration.
+
+Renewing the domain without Privacy Protection may cause contact details to become visible again.8.11. Key Points to Remember
+
+Always check the latest WHOIS information before advising customers.
+
+Privacy Protection is a paid service with no independent refund period.
+
+It is available only through the current registrar.
+
+Changes to contact details may take up to 24 hours to appear globally.9. Premium Domains9.1. What Is a Premium Domain?
+A premium domain is a desirable domain name sold at a higher price because of factors such as its length, keywords, memorability, branding potential, or commercial value.
+Potential benefits include:
+
+Easier recall
+
+Stronger branding
+
+Potential SEO benefits
+
+Investment opportunities9.2. Types of Premium DomainsRegistry Premium
+
+Sold directly by the registry.
+
+Registered instantly when registration is completed successfully.
+
+Often subject to higher annual renewal fees.
+
+Money-Back Guarantee (MBG) eligibility depends on the TLD.Aftermarket Premium
+
+Already owned by another registrant and resold through marketplaces or providers such as Afternic or Sedo.
+
+Transfers typically take 12–15 days.
+
+Renewal fees are generally standard.
+
+No MBG applies under the stated internal policy.9.3. Important Requirements
+
+Resellers must enable Selling of Premium Domains under Manage Products & Pricing.
+
+Premium domains can be purchased only through the Supersite, not the Express Cart.9.4. What Is Fast Transfer?
+Fast Transfer enables a domain to be transferred to a buyer more quickly when it is sold through marketplaces such as Afternic or Sedo.
+The domain owner must opt in through the domain provider and complete the required verification.9.5. How to Sell a Regular Domain as Premium
+
+List the domain and set its selling price through Afternic or Sedo.
+
+In ResellerClub, navigate to Products → Domain Registration → Fast Transfer → Opt-in.
+
+Enter the verification code.9.6. How to Purchase an Aftermarket Premium Domain
+
+Search for the domain on the Supersite.
+
+Add it to the cart.
+
+Select the customer account.
+
+Complete the payment.
+
+The funds remain locked until the transfer succeeds or fails.
+
+Activation typically takes 12–15 days.9.7. Why Does the Transfer Take 12–15 Days?Authorization and AuthInfo
+Payment verification typically takes 1–2 days. Obtaining the seller's transfer code may also cause delays.Transfer Approval
+Once the transfer details have been validated, the transfer generally completes automatically within 5–7 days.9.8. How to Identify the Premium Type
+
+Registry Premium: The domain is available for a fresh registration, has no existing registrant information, and may have a high renewal fee.
+
+Aftermarket Premium: The domain is already registered, may have existing registrant information in WHOIS, and generally has a standard renewal fee.9.9. Why Does the Price Increase?
+
+A WHOIS lookup may display the regular price because it cannot identify the domain's premium status.
+
+The Check Availability process identifies premium domains and displays their actual prices.9.10. Reseller Cost and Profit Margin
+
+The Supersite displays the customer's cost price.
+
+Resellers cannot configure premium-domain profit margins through Manage Products & Pricing.
+
+Escalate profit-margin queries to Client Relations.9.11. Normal Renewal Error for a Premium Domain
+A registry may reclassify a regular domain as premium, causing the first renewal attempt to fail.
+The system then updates the domain's premium status, allowing the next renewal attempt to be processed correctly.9.12. Key Points to Remember
+
+Registry Premium domains renew annually at premium rates.
+
+Aftermarket Premium domains generally renew at standard rates, subject to the maximum registration period of 10 years.
+
+Confirm MBG eligibility with the MODs before advising the customer to delete a domain.
+
+Aftermarket Premium domains are not eligible for MBG under the stated internal policy.
+
+SSL
+Digicert: paid SSL, Letsencrypt: Free SSL
+Standard SSL: Will secure the naked domain domain.com + the subdomain www.domain.com
+Warranty: USD 10,000 
+ 
+Premium SSL: Will secure the naked domain domain.com + the subdomain www.domain.com
+Warranty: USD 250,000 
+ 
+WildcRD SSL : Will secure the naked domain + unlimited first-level subdomains. 
+Warranty: USD 10,000 
+ 
+EV SSL: Will secure the naked domain.com + the subdomain www.domain.com
+Warranty: USD 1,750,000
+Note: Your Organization Name Displayed in the Certificate
+SSL Steps:
+
+Buy an SSL certificate from expresscart or supersite.
+
+The certificate will be inactive and the amount will be locked
+
+In domain overview Open Cpanel
+
+Search SSL/TLS and generate certificate sigin request
+
+add the domain and other details. (add naked domain, www will be considered by default)
+
+Copy encoded CSR (Certificate Signing Request), encoded RSA private key and paste it into notepad
+
+Go to the SSL section in the Domain overview and clcick on issue certificate
+
+paste the CSR and then choose the email for verification
+
+follow the steps in the comodo email and perform domain control validation
+
+Wait for a few minutes then copy the certificate from the SSL section
+
+In cpanel install certificate, paste the Certificate and the CA bundle.
+
+go to file manager in cpanel and search for "public_html", click on it. edit ".htaccess" file, add header code if not present.
+
+Go to SSL shopper, check realtime SSL details.
+
+For validation: email, CNAME record ya HTTP method.
+In linux it is public_html and in windows it is httpdocs
+
+FreeSSL: valid for 90days. auto renews. no warranty. main downside of it. The domain name must point to our hosting server. eg. if want to install it on cname then domain must point to a linux server. if want to install on plesk then must point to windows server.SSL Installation Across Hosting Platforms
+SSL installation procedures vary depending on the hosting environment.
+
+cPanel hosting: SSL certificates can be installed or managed through the hosting control panel, depending on the provider and available features.
+
+Windows hosting: SSL installation follows the procedures supported by the Windows web server and hosting platform.
+
+Free and paid SSL certificates: Certificate issuance, installation, validation, and renewal requirements depend on the certificate provider and hosting configuration.SSL Certificates During Website Migration
+Website migration involves moving a website from one hosting server or provider to another.
+During migration, SSL configuration must be reviewed to ensure the website continues to work over HTTPS.
+Important considerations:
+
+Identify whether the existing certificate is free or commercially purchased.
+
+Check whether the certificate and its private key are available for use on the destination server.
+
+Install or reconfigure the certificate on the new server as required.
+
+Verify that the certificate covers the correct domain names.
+
+Update DNS records where necessary and confirm that they point to the intended server.
+
+Test HTTPS connectivity after migration.
+A certificate purchased through a hosting provider may have specific transfer, installation, or licensing requirements.Troubleshooting SSL and Missing Padlock Indicators
+If a website does not display the expected secure-connection indicator, investigate the HTTPS configuration.
+Troubleshooting steps:
+
+Open the website using its HTTPS URL.
+
+Inspect the browser's connection-security information.
+
+Check whether the SSL certificate is valid, trusted, unexpired, and issued for the correct domain.
+
+Use an online SSL checker to review the certificate and connection.
+
+Check for mixed content, where a secure page loads resources over HTTP.
+
+Review server configuration and certificate-chain errors if problems persist.
+A missing or changed padlock indicator does not automatically mean that the certificate is invalid. Browser interfaces vary, and the underlying connection-security details should be examined.SSL Diagnostic Tools
+Online SSL checkers and command-line utilities can help diagnose certificate and HTTPS problems.
+
+Online SSL checkers: Inspect certificate validity, expiration, hostname coverage, and certificate-chain information.
+
+Why No Padlock: Can help identify insecure resources or mixed-content problems when available.
+
+curl: Can be used to inspect HTTPS responses and diagnose connection or certificate errors.
+If a diagnostic website is unavailable, use another reputable tool.Free SSL Installation and Domain Verification
+Some hosting panels require domain ownership verification before issuing a free SSL certificate.
+Common verification methods include:
+
+Email verification: Confirm domain ownership through an approved email address.
+
+CNAME verification: Add a specified CNAME record to the domain's DNS configuration.
+
+Other supported methods: Depending on the provider, verification may also use DNS TXT records or HTTP-based validation.
+After verification:
+
+Complete the certificate issuance process.
+
+Install or activate the certificate through the hosting panel.
+
+Confirm that the certificate covers the intended domain.
+
+Test the website over HTTPS.
+The exact procedure depends on the hosting provider and the certificate service being used.Key Takeaways
+
+SSL installation steps differ between cPanel, Windows hosting, and other control panels.
+
+SSL certificates must be reviewed and correctly configured when migrating a website.
+
+HTTPS problems may arise from invalid certificates, incomplete certificate chains, incorrect server configuration, or mixed content.
+
+Online SSL checkers and curl are useful diagnostic tools.
+
+Domain verification may be required before a free SSL certificate can be issued.
+
+Always verify the final HTTPS configuration after installation or migration.
+
+rctechsup12@gmail.com
+sajEt7Abr$da
+
+https://ipa.eigbox.com
+
+Qwerty@1111
+
+ssh-keygen -b 4096 -t rsa
+
+cat ~/.ssh/id_rsa.pub
+
+jump1.pro1.eigbox.com
+jump2.pro1.eigbox.com
+jump1.atl1.eigbox.com
+jump1.atl2.eigbox.com
+open pageant, add keys
+Open putty
+Paste hostname (jump1.pro1.eigbox.com)
+SSH > auth > enable allow agent forwarding
+accept and open
+login: shayan.ahmad
+pass: Newfold@@123
+Unable to send email:
+Check the MX, SPF records, send/receive mail from test mail, check kafka logs, send ss to customer, escalate to MODs if not fixed.
+
+Cloudmark is the spam filter for business email.
+
+Pending ownership verification: Needs SPF record to propagate for this issue to resolve in orderbox.
+
+In a single email to, cc, bcc total cannot exceed 50 recepients. for more you have to use a mailing list.
+Business Email:
+Inbound: 300 emails per hour per email account
+Outbound: 100 emails per hour per email account
+
+Enterprise Email:
+Inbound: 300 emails per hour per email account
+Outbound:
+
+200 emails per hour per email account
+
+2400 emails per day per email account
+
+5000 emails per hour per domain
+
+POP
+Secured: 995
+Non-Secured: 110
+
+IMAP
+Secured: 993
+Non-Secured: 143
+
+SMTP
+
+Secured: 465
+Non-Secured: 25 & 587
+Port 25 may not work as many ISPs block this port to prevent spamming.
+Our business email and enterprise email orders do not support SSL/TLS for SMTP. Thus, we must always use STARTTLS encryption.
+
+Troubleshoot any email client issue:
+
+SS of the error message
+
+SS of the entire email client config settings.
+
+Public IP of the system where the email client is configured
+
+Raiders: Everything else (Domain, DNS, Supersite, etc)
+Rangers: Shared Web hosting
+Web HostingLinux Shared Hosting
+Three plans are available: Standard, Business, and Pro.
+
+Standard: 1–3 years, 1 domain, 20 GB NVMe storage, 200 GB bandwidth, and 10 email accounts.
+
+Business: 3 months–3 years, 5 domains, 25 GB NVMe storage, unmetered bandwidth, and 25 email accounts.
+
+Pro: 3 months–3 years, 10 domains, 50 GB NVMe storage, unmetered bandwidth, and 50 email accounts.
+Additional Features:
+
+Unmetered bandwidth: No strict bandwidth limit, subject to our acceptable usage policy.
+
+cPanel: All plans include cPanel for easy hosting management.
+
+One-click installations: Install 400+ software applications using Softaculous.
+
+Free SSL certificates: Included with all plans.
+
+Supersite
+
+FQDN: has all TLD, domain, subdomain. www.xyz.com
+Generic Top-Level Domain (gTLD): .com .org .net; accessible to anyone worldwide. 1-10 yrs registration
+Country Code Top-Level Domain (ccTLD): geography based, specifc requirements to obtain and registration depends on that regional authority.
+ICANN, which stands for Internet Corporation for Assigned Names and Numbers: The ICC of domains, handles disputes, governs all registrants, etc.
+Registry: main org that holds the TLD.
+Registrar: middlemen, GoDaddy, ResellerClub, etc.
+Registrant: the one that actually buys the domain for their use.
+Reseller: the one that resells our product. white lablling policy at ResellerClub.
+Refund request facilitated within a week.
+
+Reseller needs to sign up first get access and then add the minimum funds to account to activate it.
+1500 INR into the account to activate the reseller account.
+A BOTS customer need not sign up before they just need to directly buy the item and within the checkout process to create account.
+
+Types of transactions:
+Receipt: proof when added funds.
+Invoice: proof of any kind of purchase or renewal.
+Credit note: Returning of money back to the reseller.
+Debit note: Withdrawing money from the wallet.
+Total receipt: total amount added into the wallet till now (withdrawn funds will have an impact on this)
+
+Domain lifecycle
+Add Grace period: 4 days, full refund - 1 dollar charge.
+expiry:
+Renewal grace period: 36 days, can pay the normal renewal charge.
+Queued for deletion: 6 days, can be backordered by someone, normal renewal charge
+Redemption or Restoration period: 30 days, domain is back to registry, extra charge to restore domain 
+Pending deletion period: 5,7 days. nothing can be done, will be deleted by registry and then added to the pool of available domains.
+RAA verification: only required for gTLD and not ccTLD
+Registrant's email verification when registering a domain, has to be done within 15 days. If not done in time then domain becomes suspended. Can be verified even after suspension but during suspension the domain and website will not be accessible. RAA needs to be done only once, a verified email can register multiple domains.
+RAA email is sent by the main registrar, in our case, resellerclub (i.e PDR) will send all these emails and will spoof emails based on the reseller. Spoofing is not permitted if registrant has a gmail or account then we have to send manual email.
+IRTP Inter-Registrar Transfer Policy:
+process of changing ownership of the domain from one registrant to another. Every time a change of registrant takes place, the policy is called upon and a series of confirmation and approval emails are triggered.
+Only applicable for transfers within the same registrar.
+ IRTP is triggered: 
+
+Registrant Name is modified OR
+
+Registrant Company Name is modified OR
+
+Registrant Email ID is modified OR
+
+All of the above are modified.
+Email for approval is sent to the losing and the gaining registrant for confirmation before the IRTP action is finalized.
+IRTP DA (Designated Agent)
+Specific type within IRTP where the losing registrant does not have access to their email inbox or for whatever reason cannot approve it from their side, in this option a mandatory transfer lock will be there.
+IRTP URL is valid for 60 days
+
+Domain Status Code, EPP (Extensible Provisioning Protocol)
+indicates the status of domain registration, cam be found in whois.
+Client Locks
+
+clientTransferProhibited >> Lock placed at the registrar that prohibits the domain from being transferred. (Domain can be Renewed, Updated & Deleted)
+
+clientRenewProhibited >> Lock placed at the registrar that prohibits the domain from being renewed. (Domain can be Transferred, Updated & Deleted)
+
+clientUpdateProhibited >> Lock placed at the registrar that prohibits the Contact Details and Whois Details to be updated. (Domain can be Renewed, Transferred & Deleted)
+
+clientDeleteProhibited >> Lock placed at the registrar that prohibits the domain from being deleted. (Domain can be Transferred, Renewed & Updated)
+
+clientHold >> DNS Resolution is suspended at the Registrar
+Who can place a client lock? Registrar (Us), Reseller, and Customer
+possible reasons on why te registrar can suspend a domain
+A) Domain suspended by the Abuse Mitigation team
+B) Domains suspended by the Risk Mitigation team
+
+Transaction related issues
+
+Chargeback
+C) Non-Payment of invoice (Automatic or system-generated suspension)
+
+Server Locks
+
+serverTransferProhibited >> Lock placed at the registry that prohibits the domain from being transferred. (Domain can be Renewed, Updated & Deleted)
+
+serverRenewProhibited >> Lock placed at the registry that prohibits the domain from being renewed. (Domain can be Transferred, Updated & Deleted)
+
+serverUpdateProhibited >> Lock placed at the registry that prohibits the Contact Details and Whois Details to be updated. (Domain can be Renewed, Transferred & Deleted)
+
+serverDeleteProhibited >> Lock placed at the registry that prohibits the domain from being deleted. (Domain can be Transferred, Renewed & Updated)
+
+serverHold >> DNS Service is suspended at the Registry
+
+Contact the abuse team if there is server lock or hold. We do not escalated .cn, .eu, .uk and radix registry domains to abuse teams.
+
+Other EPP Status Codes
+addPeriod >> Grace period after registration. If a registrar deletes the name during this period, the registry MAY credit the registrar the cost of registration.
+renewPeriod OR autoRenewPeriod >> Grace period after a domain name has been renewed by the registrar. If the registrar deletes the name during this period, the registry credits the registrar with the cost of renewal.
+redemptionPeriod >> Status code indicating that your registrar has asked the registry to delete your domain name. It will remain in this status for 30 days. Five days after this period, your domain name will be deleted from the registry database. The domain name can then be registered by anyone.
+pendingDelete >> Status code indicating that your domain name has been in redemptionPeriod status for 30 days and you haven't restored it. The name will remain in this status for five more days before being deleted from the registry database. It can then be registered by anyone.
+pendingRenew >> Status code indicating that a domain name renewal request has been received and is being processed.
+pendingRestore >> Status code indicating that your registrar has asked the registry to restore your domain name from the redemptionPeriod. The domain name will remain in this status for seven days, whilst the registrar provides confirmation of the restoration request. Failure to provide confirmation will return the domain name to redemptionPeriod.
+inactive >> Status code indicating the domain name has no delegated name servers. The domain name is not activated in the DNS and won’t resolve.
+OK >> Standard status after registration. No pending actions and the name can be updated, transferred, or renewed by the registrar.
+pendingTransfer >> Status code indicating that a domain name transfer request has been received and is being processed.
+GDPR
+
+GDPR Protection is a free service.
+
+GDPR Protection is given only to EU citizens or residents.
+
+If any one of the domain contacts contains the address of the EU region, the domain will have GDPR protection.
+
+Enabling GDPR masks the contact details of the domain.
+
+Disabling GDPR displays the contact details of the domain.
+
+It takes about 24 hours for the contact details to be masked or displayed globally.
+
+Privacy Protection and GDPR Protection cannot be used at the same time. 
+
+When we try to disable GDPR, an authorization email will be sent to the registrant's email address. The registrant gets 5 days to authorize the email. Only after the registrant's verification, GDPR will be disabled. 
+Move Services
+
+Domain or Order ID that needs to be moved: 
+
+Reseller ID of the client who contacted us on the chat: 
+
+Customer ID where the order is currently present: 
+
+Customer ID where the order needs to be moved: 
+
+Reseller ID of the client whose Support PIN is confirmed: 
+
+Can only be used to move orders within the same registrar.
+
+All the orders associated with the domain will be moved.
+
+Inactive, Expired, and Suspended orders cannot be moved. (Only domains in Renewal Grace Period can be moved)
+
+If the previous actions are stuck, the domain cannot be moved until the previous actions are processed first.
+
+Move services action can be placed from the reseller or customer account where the domain is currently present.
+
+Orders with pending customer invoices cannot be moved. We need to cancel the customer's pending invoice as a bad debt before moving the order.
+
+If the domain has an incorrect zip code, the order cannot be moved. We need to correct the zip code by modifying the contact details of the domain. 
+
+A domain cannot be moved within the money-back grace period of 4 days. 
+
+Move Services is free and the domain will be moved instantly. 1. What Is Domain Transfer?
+
+Domain transfer means moving a domain from one registrar to another.
+
+Transfer In: Domain moves to us (gaining registrar). Transfer Out: Domain moves away from us (losing registrar).2. Requirements for Domain Transfer
+
+The losing registrar must unlock the domain and provide the EPP/Transfer Code (Domain Secret).
+
+The domain's WHOIS status must be OK; clientTransferProhibited indicates a transfer lock.3. Roles of Registrars
+
+Losing Registrar: Unlocks the domain and provides the transfer code.
+
+Gaining Registrar: Accepts the transfer request, collects payment, and processes the transfer.4. Domain Transfer In and Out
+
+Transfer In: Submit the domain and transfer code through the Supersite, select the customer account, and complete payment.
+
+Transfer Out: Disable Theft Protection, verify WHOIS status, provide the transfer code, and ask the customer to initiate the request with the gaining registrar.5. Why Is a Domain Locked?
+
+Domains generally cannot be transferred within 60 days of registration, a previous transfer, or certain registrant contact changes under IRTP.
+
+Other causes include Theft Protection, reseller locks, or domain suspension.6. How to Resolve clientTransferProhibited
+
+Check the registration date, transfer history, IRTP contact changes, reseller lock, and suspension status.
+
+Disable Theft Protection or the reseller lock where applicable; mandatory 60-day locks cannot be removed, so advise the customer when the lock expires.7. Stages of Domain Transfer In
+
+Awaiting Auth Info: The registry verifies the EPP code and domain status. Incorrect/missing codes or a locked domain prevent the transfer from proceeding.
+
+Transfer Waiting for Losing Registrar's Approval: WHOIS shows pendingTransfer; the transfer typically completes automatically within 5–7 days.8. Transfer Payment and Renewal
+
+Transfer fees are reserved in Locked Funds until the transfer succeeds or fails.
+
+Successful transfers generally renew the domain for one additional year, subject to registry rules and exceptions.9. Expediting a Transfer
+
+Transfer In: Contact the losing registrar to approve or release the transfer; we cannot expedite it as the gaining registrar.
+
+Transfer Out: Active or soon-to-expire domains cannot be expedited; expired domains may be escalated to Raiders after customer and domain validation, with manual approval typically taking 4–6 hours.10. Fraud Prevention
+
+Verify that the order belongs to the reseller account of the person contacting support.
+
+Obtain MOD approval before assisting with Move Services, internal transfers, or expediting transfers of expired domains.11. Cancelling a Transfer
+
+Transfer In: Cancel through the Order Overview Page before the transfer begins; once pendingTransfer starts, the registrant may need to reject the request or contact the losing registrar.
+
+Transfer Out: If WHOIS shows pendingTransfer, cancel through the LogicBoxes support account; otherwise, the customer should contact the gaining registrar.12. Losing One Year of Renewal
+
+A transfer generally adds one year, but transferring an expired domain within 45 days of renewing it may result in losing that extra year.
+
+The customer must contact the losing registrar regarding any applicable renewal refund; the losing registrar may be unable to provide it.13. Internal Domain Transfers
+
+Domains can move between different reseller accounts or platforms, such as ResellerClub and LogicBoxes, using the standard transfer process.
+
+Confirm the relevant account Support PINs and obtain MOD approval before assisting with internal transfers.14. Move Services vs. Domain Transfer
+
+Move Services: Moves a domain between accounts under the same registrar instantly, usually without a fee.
+
+Standard Transfer: Requires a transfer code and fee and takes 5–7 days; offer both options when applicable.
+
+Transfer
+
+The above-mentioned transfer process is only for gTLDs. The process of ccTLDs is different. Refer to the KB of the respective ccTLD to know more about its transfer process. 
+
+Losing registrars unlock the domain and share the transfer code
+
+Transfer In requests are placed from the panel of the gaining registrar
+
+Transfer fees are paid to the gaining registrar 
+
+Transfer approval emails are no longer sent to the admin contact of the domain
+
+Once a transfer request is placed, the registry verifies the EPP code and EPP status of the domain
+
+Action waiting for the domain to be unlocked >> Ask the client to contact the losing registrar to unlock the domain
+
+Action waiting for domain secret >> Ask the client to contact the losing registrar to get the correct EPP code
+
+Transfer waiting for losing registrar's approval >> Ask the client to wait for 5-7 days for the domain to be transferred
+
+pendingTransfer >> Ask the client to wait for 5-7 days for the domain to be transferred.
+
+If you are transferring a domain that is registered or renewed for 10 years, then you will not receive an extra year of renewal upon the completion of the transfer.
+
+If the status of the domain is pendingTransfer, the domain cannot be renewed, and the nameservers and contact details cannot be updated. Any actions cannot be placed on the domain name. If you try to modify any details during pendingTransfer, you will get an error stating Object Status Prohibits Operation.1. What Is Privacy Protection?
+
+A paid add-on that masks a domain owner's contact details on WHOIS using generic contact information.
+
+Helps reduce unsolicited emails, calls, and messages by hiding personal information.2. Benefits and Availability
+
+Privacy Protection is a paid service and can be purchased during domain registration or afterward.
+
+Supported for gTLDs, but not supported by our service for ccTLDs such as .IN.3. How to Purchase Privacy Protection
+
+During registration, add it through the Express Cart or Supersite; for existing domains, go to Control Panel → Order Information → Privacy Protection → Buy Privacy.
+
+It can only be purchased from the domain's current registrar or provider.4. Pricing and Renewal
+
+Resellers can view their cost price and set selling prices under Settings → Manage Products & Pricing → Domain Registration → Add-on Services → Privacy Protection.
+
+The service is purchased until the domain's expiration date, with pro-rata pricing; it can be renewed along with the domain.5. Enable or Disable Privacy Protection
+
+Enable or disable it from Order Overview Page → Domain Registration → Privacy Protection.
+
+Changes to WHOIS contact details generally take up to 24 hours to appear globally.6. Refund Policy
+
+Privacy Protection has no independent money-back period.
+
+If the domain is deleted within its 4-day money-back grace period, the Privacy Protection fee is refunded; otherwise, no refund is provided.7. Domain Registrar Restrictions
+
+Privacy Protection cannot be purchased through us for domains registered with another provider, such as GoDaddy.
+
+Customers must contact their current registrar to purchase the service.8. Privacy Protection for .IN Domains
+
+Our Privacy Protection service does not support ccTLDs, including .IN.
+
+If .IN contact details are hidden on WHOIS, it is generally due to the registry's RDDS service, not our Privacy Protection; refer the customer to the registry.9. GDPR and Privacy Protection
+
+GDPR and Privacy Protection cannot operate simultaneously because both mask contact details.
+
+GDPR is enabled by default; enabling Privacy Protection disables GDPR, and disabling Privacy Protection re-enables GDPR automatically.10. Domain Expiration and Privacy Protection
+
+If Privacy Protection is disabled before domain expiration, contact details become visible after the change propagates.
+
+If enabled through expiration, protection may continue after expiration; renewing without Privacy Protection can make contact details visible again.11. Key Points to Remember
+
+Always check the latest WHOIS information before advising customers.
+
+Privacy Protection is paid, has no independent refund period, is available only through the current registrar, and requires up to 24 hours for changes to reflect globally.1. What Is a Premium Domain?
+
+A desirable domain sold at a higher price due to its length, keywords, memorability, branding, or commercial value.
+
+Benefits include easy recall, stronger branding, potential SEO benefits, and investment opportunities.2. Types of Premium Domains
+
+Registry Premium: Sold directly by the registry; registered instantly, with high renewal fees payable annually. MBG depends on the TLD.
+
+Aftermarket Premium: Already owned and resold through providers like Afternic or Sedo; transfer takes 12–15 days, with normal renewal fees and no MBG.3. Important Requirements
+
+Resellers must enable Selling of Premium Domains under Manage Products & Pricing.
+
+Premium domains can only be purchased through the Supersite, not the Express Cart.4. What Is Fast Transfer?
+
+Enables faster transfer of a domain to the buyer when sold through Afternic or Sedo.
+
+The domain owner must opt in through the domain provider and complete verification.5. How to Sell a Regular Domain as Premium
+
+List the domain and set a price through Afternic or Sedo.
+
+Navigate to Products → Domain Registration → Fast Transfer → Opt-in in ResellerClub and enter the verification code.6. How to Purchase an Aftermarket Premium Domain
+
+Search for the domain on the Supersite, add it to the cart, select the customer account, and complete payment.
+
+Funds remain locked until transfer succeeds or fails; activation typically takes 12–15 days.7. Why Does the Transfer Take 12–15 Days?
+
+Authorization and Authinfo: Payment verification takes 1–2 days; obtaining the seller's transfer code may cause delays.
+
+Transfer Approval: Once validated, the transfer generally completes automatically within 5–7 days.8. How to Identify the Premium Type
+
+Registry Premium: Fresh registration with no existing WHOIS registrant data and a high renewal fee.
+
+Aftermarket Premium: Existing domain with seller information in WHOIS and a normal renewal fee.9. Why Does the Price Increase?
+
+WHOIS Lookup may show the regular price because it cannot identify premium status.
+
+The Check Availability process identifies the premium domain and displays its actual price.10. Reseller Cost and Profit Margin
+
+The Supersite displays the customer's cost price; resellers cannot set premium margins through Manage Products & Pricing.
+
+Escalate profit-margin queries to Client Relations.11. Normal Renewal Error on a Premium Domain
+
+A registry may reclassify a regular domain as premium, causing the first renewal attempt to fail.
+
+The system then updates the domain's premium status, allowing the next renewal attempt to process correctly.12. Key Points to Remember
+
+Registry Premium domains renew annually at premium rates; Aftermarket Premium domains renew at normal rates, subject to the 10-year maximum tenure.
+
+Confirm MBG eligibility with the MODs before advising deletion; Aftermarket Premium domains have no MBG.
+DNS
+Ways to point a domain to a hosting server.
+Option 1 : Update the hosting nameservers: 24-48 hrs for changes to take effect.
+get the nameserver from the hosting provider, copy it and paste it into the domain nameserver.
+
+Types of DNS records
+A record: maps a hostname to an IP V4 address.
+AAAA record: maps a hostname to an IP V6 address.
+MX record: Added if want to receive emails. to add it to the server there needs to an A record for the same hostname.
+CNAME: redirect with masking. not used for naked domain, always within subdomain mei redirect ke liye use krna.
+
+If the domain is using orderbox nameservers then records needs to be updated in Manage DNS section.
+If the domain is using Linux hosting then you update the records in C panel zone editor.
+If the domain is using Windows hosting then you update the records in PLESK panel DNS settings.
+Orderbox nameservers = Manage DNS
+Linux hosting nameservers = cPanel (Zone Editor)
+Windows hosting nameservers = Plesk (DNS Settings)
+
+Option 2: manually add records in the active DNS zone. or Update Hosting DNS records in the DNS zone of the current nameservers (Active DNS Zone)
+
+Web hosting:
+Linux Shared Hosting:
+types: Standard, business and pro
+Standard: 1-3yrs, 1 domian, 20gb nvme , 200 GB BW, 10 email accs
+Business: 3m-3yrs, 5 domain, 25gb nvme, unmetered BW, 25 email accs
+Pro: 3m-3yrs,10 domain, 50gb nvme, unmetered BW, 50 email accs
+Unmetered means no strict limit but still has to be within acceptable usage range. All come with cpanel and 1 click install of 400+ s/w via softaculous. free SSL cert in al plans too.
+
+exim server > proofpoint cloud filter > proofpoint outbound servers
+
+mysql port no 3306
+
+inodes <server> <path>
+inodes 162.222.225.91 /home4/samplfie
+
+whitelist <domain> <add|del> <server> <rule id>
+whitelist sampledomainrcc.com add 162.222.225.91 350001
+
+Cloud Hosting
+Cloud hosting : server in US  
+Cloud Sites: server in India
+
+Minimum tenure of cloud hosting: 1 month
+telescopic pricing
+1 cpanel on all cloud plans
+
+Personal SSD: 
+Business
+Pro SSDTypes of DNS Records
+
+A Record: Maps a hostname to an IPv4 address.
+
+AAAA Record: Maps a hostname to an IPv6 address.
+
+MX Record: Specifies the mail server responsible for receiving emails for a domain. The mail server's hostname must resolve to an IP address, typically through an A record or an AAAA record.
+
+CNAME Record: Maps one hostname to another hostname (an alias). It is commonly used for subdomains and generally cannot be used for the root (naked) domain.
+
+TXT Record: Stores text-based information in DNS. It is commonly used for domain ownership verification, email authentication (SPF and DKIM), and email security policies (DMARC).
+
+NS Record: Specifies the authoritative nameservers responsible for managing the DNS records of a domain or subdomain. These records determine which DNS servers provide authoritative answers for the domain.
+
+SRV Record: Specifies the hostname and port of a server providing a particular service. It is commonly used for services such as VoIP, messaging, and other applications that require service discovery.Where to Update DNS Records
+The location where you update DNS records depends on which nameservers are active for your domain.
+
+Orderbox Nameservers: Update records in the Manage DNS section.
+
+Linux Hosting Nameservers: Update records in cPanel → Zone Editor.
+
+Windows Hosting Nameservers: Update records in Plesk → DNS Settings.Quick Reference
+
+Nameservers
+Where to Manage DNS
+
+Orderbox
+Manage DNS
+
+Linux Hosting
+cPanel (Zone Editor)
+
+Windows Hosting
+Plesk (DNS Settings)Option 2: Manually Update DNS Records
+Manually add the required records to the active DNS zone, or update the hosting DNS records in the DNS zone managed by the domain's current nameservers (the Active DNS Zone).
+
+DNS Branding process:
+
+Branding settings in orderbox. Name servers and choose the Fully branded name servers.
+
+Name the servers as ns1, ns2,.. and so on. and then update.
+
+each nameserver will have 4  ip address with it.
+
+Go to the domain overview page and add Child Name servers CNS, for each name server and its corresponding IP address.
+
+Go to manage DNS and create the same 16 A records of domain nameservers and their IP address.
+
+Then go to the Name Server section and add the 4 nameservers.
+
+Checklist for DNS Troubleshooting.
+1. Go to Whois
+2. Check the name of the domain registrar
+3. Check the EPP status code of the domain
+4. Check the domain's current nameservers to identify the active DNS zone.
+5. In the case of fully branded nameservers, copy the nameservers and check the A record. Then reverse the IP to check the
+server's name.
+The following server names belong to us:
+
+Unified layer (Hosting DNS zone)
+
+Webhostbox.net (Hosting DNS zone)
+
+Directi (Hosting DNS zone)
+
+Orderbox (Orderbox DNS zone)
+
+Check the A record of the domain (Dig)
+
+If you do not get the IP address or if you get an SOA, follow the below-mentioned steps:
+
+Check if the nameservers were modified recently (From OBEE >> Action History)
+
+Check if the records are added correctly in Manage DNS
+
+If the records are added correctly, check the timestamp of the DNS record (Manage DNS only)
+
+Ensure that fully branded nameservers are branded correctly (Check CNS from Internic and dig the A records of the CNS)
+
+Ensure that the records added in Manage DNS are active (Records should not be inactive or suspended)
+
+Use dig @nameserver or specify myself command to fetch the record directly from the zone
+
+Run Auth Resolution and ask the client to wait for propagation (4-6 hours)
+
+If someone already used auth resolution earlier, then check with the MODsDuration
+modify nameserver: 24-48hrs
+DNS records: 4-6 hrs
+
+Premium DNS
+Premium DNS offers several potential advantages over standard DNS services:
+
+Faster DNS updates: A low TTL (Time to Live), such as 2 minutes, can allow cached DNS records to expire sooner. Actual propagation time depends on resolver caching and DNS provider infrastructure.
+
+Enhanced security: Premium DNS services may provide additional protections against DNS-related attacks.
+
+Proxy and IP masking: DNS services do not necessarily include proxying or IP-masking capabilities. These features may require a separate service, such as Cloudflare.

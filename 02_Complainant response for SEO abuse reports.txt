@@ -1,0 +1,56 @@
+Complainant response for SEO abuse reports
+==========================================
+
+If the hosting is with us but not resolving:  
+ 
+Hello Team,
+Thank you for your report.
+We have reviewed your request and confirm that the reported content has been removed from our hosting platform and is no longer accessible on our servers.
+Please be aware that, although the content has been taken down, it may still appear in Google Search results temporarily due to caching or indexing by Google. As a hosting provider, we do not control third-party search engines and cannot remove or influence search listings.
+For removal from Google Search, we recommend submitting a request directly through their official channels:
+🔹 Google Content Removal Tool (for outdated or personal content):https://support.google.com/websearch/troubleshooter/3111061
+🔹 Google Legal Removal Request (for issues involving privacy, defamation, copyright, etc.):https://support.google.com/legal/troubleshooter/1114905
+We hope this helps. If you have any further questions regarding content hosted with us, feel free to reach out.
+ 
+Regards,
+Abuse Mitigation Team
+__________________
+ 
+---
+ 
+If the hosting is not with us -
+ 
+Hello Team,
+ 
+Thank you for contacting us.
+ 
+The domain “______” is merely registered with us. As the registrar, we do not host or control the website content. SEO spam and similar issues (such as hacked pages, injected links, or cloaking) are content matters that can be investigated and removed by the web hosting provider.
+ 
+We therefore recommend that you contact the hosting provider for this domain. You can identify the host and get technical details using:
+- https://centralops.net/co/
+- https://whoishostingthis.com/
+ 
+You may also submit a spam report to Google so they can review or deindex the URLs:
+- https://developers.google.com/search/help/report-quality-issues
+ 
+Do let us know in case of any further queries.
+ 
+ 
+Regards,
+Abuse Mitigation Team
+____________
+ 
+---
+ 
+SEO de-indexing steps ( if created a case for hosting )
+ 
+To resolve this, we suggest the following steps as you seem appropriate:
+- Update or Remove Outdated Content: Ensure that any old or incorrect pages are either deleted or updated to reflect current, accurate information.
+- Use 404 or 410 Status Codes: For pages you want completely gone, set them to return a 404 (not found) or 410 (gone) status to signal search engines that these pages should no longer be indexed.
+- Add 'Noindex' Meta Tags: For pages you want to keep but temporarily hide from search results, insert a 'noindex' meta tag in their HTML. Then, ask Google to recrawl these pages via Google Search Console.
+- Update robots.txt File: Block search engines from crawling specific URLs or sections of your website that contain outdated or unwanted content.
+- Request Re-crawling & Removal: Use Google Search Console to submit removal requests for URLs you want to disappear from search results. Verify your site as a property first, then manage URLs accordingly.
+- Maintain Proper Technical Practices: Work with your developers to ensure that site structure and configurations prevent old or malicious content from re-emerging, and that your current content is properly optimized for SEO.
+ 
+SEO Spam Removal References: https://www.malcare.com/blog/seo-spam/
+---

@@ -1,0 +1,50 @@
+Grievance officer ( Escalation / Brandings )
+============================================
+
+Escalate - WSE support Compliance Tier 1 ( Case Based )
+------------------------------------------------------------------------------------
+Interim Update
+Hello Team,
+This is to acknowledge receipt of your email. Your query is being checked with the appropriate team and a response shall be provided to you soon to address/guide you with your concern.
+ 
+Meanwhile, your patience is highly appreciated.
+ 
+ 
+Regards,
+Grievance Officer
+ 
+------------------------------------------------------------------------------------
+Updating via a new case - For Abuse normal procedures
+Hello Team,
+ 
+Thank you for reaching out to us.
+ 
+We have made a note of this complaint. Your issue has been escalated to our Abuse Mitigation Team and they have addressed your request via Ticket ID - _____.
+ 
+For any further correspondence, please update Ticked Id ___________.
+ 
+ 
+Regards,
+Grievance Officer
+____________
+ 
+------------------------------------------------------------------------------------
+When the domain has already been suspended by us
+Hello Team,
+Thank you for reaching out to us. We have escalated the case to the Abuse Mitigation Team and they have suspended the domain name ''.
+Kindly clear your browser cache and check the same after 5-6 hours.
+Feel free to reach out to us for further queries.
+ 
+Regards,
+Grievance Officer
+_________
+ 
+------------------------------------------------------------------------------------
+Forwarded to another team Update
+Hello Team,
+Thank you for contacting us. Please note that we have forwarded the complaint to the concerned team and they shall take action based on the investigation.
+ 
+Feel free to let us know if you have any concerns.
+
+Regards,
+Grievance Officer

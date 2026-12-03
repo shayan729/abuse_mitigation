@@ -1,0 +1,313 @@
+Web hosting
+===========
+
+1. Shared Hosting Plans
+Shared hosting is a type of hosting in which multiple customers' websites are hosted on the same server.Types of Hosting
+
+Windows Hosting
+
+Linux Hosting
+Note: .NET applications may require Windows hosting, depending on the .NET version and application requirements. Modern .NET applications can also run on Linux.Domain Registration and Hosting Setup
+
+Register a domain name.
+
+Purchase a hosting plan.
+
+Upload the website files to the hosting server.
+
+Configure DNS records to point the domain name to the hosting server.
+ DNS mein domain ki pointing karvaani hoti hai.Shared Hosting Features
+
+30-day money-back guarantee: Eligible plans may offer a 30-day money-back period.
+
+Monarx: Installed on Linux shared hosting panels to scan for and remove malware.2. Single-Domain Linux Hosting
+
+You get one cPanel account, where you can host only one website.
+
+Add-on domains cannot be added.
+
+Minimum tenure: 1 year.
+
+Maximum tenure: Up to 3 years per slab, with the option to extend the total tenure to 10 years by adding slabs.
+
+Telescopic pricing: Pricing may vary depending on the selected tenure.Email Access Through Roundcube
+To access email through Roundcube:
+cPanel → Check Email → RoundcubePro Plan
+
+During the first 24 hours, only five items will be displayed.
+Note: Confirm what these five items refer to, such as emails, logs, or another feature.3. cPanel DetailscPanel Ports
+
+Port 2082: Non-secure cPanel access.
+
+Port 2083: Secure cPanel access (HTTPS).Accessing cPanel
+You can access cPanel through three methods:
+
+Overview page
+
+OBEE
+
+PuTTY
+PuTTY command: pwtemp setuser cpanelusername ipaddress
+The IP address can be obtained from OBEE.
+Other details and options:
+
+Direct URL, also referred to as the temporary URL.
+
+Login details.
+
+Change password.Retrieving Exim Logs
+Steps:
+
+Open loggrep.
+
+Select the account for which you want to retrieve logs.
+
+Select the log type: Exim.
+
+Enter the IP address obtained from cPanel.
+ Email logs check karne ke liye loggrep mein account select karo, log type Exim choose karo, aur cPanel se IP address enter karo.Email Account Management
+Navigate to:
+cPanel → Email Accounts
+Available actions include:
+
+Create an email account.
+
+Change the password.
+
+Delete an account.
+
+Suspend an account.
+
+Access other available email management options.Email Filters vs. Global Email Filters
+
+Email Filters: Apply to a specific email account.
+
+Global Email Filters: Apply to all email accounts within the cPanel account.Permission Fix
+
+Use the Perm Fix feature to restore default file and directory permissions.File Manager
+
+Use File Manager to manage website files and directories.When the Domain Is Not Pointing to the Server
+If the domain is not pointing to the hosting server, use the server IP address along with the appropriate port number to access the service, if supported.4. FTP, FTPS, and SFTP
+
+FTP: File Transfer Protocol.
+
+FTPS: FTP secured with TLS/SSL.
+
+SFTP: Secure File Transfer Protocol, which operates over SSH.
+For SFTP:
+
+Use the cPanel username.
+
+Use port 22.5. PHP and SMTP Details
+
+PHP configuration details.
+
+SMTP configuration details.
+These settings are used to configure the website's PHP environment and outgoing email service.6. Domain Redirection
+Domain redirection sends visitors from one domain to another.
+Example: hardee.com redirects to facebook.com.
+
+Without masking: The destination domain generally appears in the browser's address bar.
+
+With masking: The original domain may remain visible, depending on the method used. This requires appropriate hosting or DNS configuration, and sometimes additional code or proxy configuration.7. DatabasesCreating a Database
+Follow these steps:
+
+Create a database.
+
+Create a database user.
+
+Assign the user to the database with the required privileges, including full privileges if necessary.
+
+Update the website's database configuration file with the database name, username, password, and host.Database Import Limit
+
+The default database import limit may be 50 MB.
+
+If the database exceeds this limit, use a supported database client or another approved import method.Database Clients
+Examples include:
+
+Toad
+
+MySQL Workbench8. Cron Jobs
+
+Cron jobs are used to schedule tasks to run automatically.
+
+The minimum scheduling interval may be 15 minutes, depending on the hosting platform's restrictions.9. ModSecurity (ModSec)
+
+ModSecurity is a web application firewall (WAF).
+
+It helps protect websites against malicious requests and common web application attacks.10. Hosting Plan Upgrades and Downgrades
+
+Expired hosting plans cannot be upgraded or downgraded.
+
+Only active hosting orders can be upgraded or downgraded, subject to the applicable plan and account restrictions.11. Name Servers and Dedicated IPsName Servers
+
+Name servers help direct a domain name to the appropriate DNS records.Dedicated IPs
+
+A dedicated IP may be required for certain configurations, such as installing or configuring a gateway.
+
+Refund eligibility and validity depend on the applicable policy.
+
+The dedicated IP remains active for the duration specified by the hosting service.
+
+The amount may be adjusted automatically when applicable.
+
+All users or services covered by the relevant configuration may use the dedicated IP.
+Note: Confirm the exact billing, refund, and sharing policies before communicating them to customers.12. Multi-Domain Hosting
+
+Minimum tenure: 3 years.
+
+Admin Details: Administrative details are provided instead of the standard cPanel interface.
+
+Domains are created inside the home directory.13. Proofpoint and IP/Domain BlacklistingAUP / BL / IP Blacklisting
+
+A customer may report an email bounce-back indicating that the IP address or domain has been blacklisted.
+
+Use dig to check DNS information.
+
+Check the reverse DNS/PTR record for the server IP address.
+
+Investigate the reason for the blacklisting.
+
+Check the relevant blacklist provider or reporting service.
+Names mentioned in the process:
+
+Spamhaus
+
+Abuse
+
+Cloudmark
+
+Rangers
+Note: Verify the exact internal workflow and the role of each service before using this as a troubleshooting procedure.14. Handling a Hacked Website or Malware Infection
+Follow these steps when a website is hacked or malware is detected:
+
+Provide the appropriate response template to the customer.
+
+Retrieve the access logs and share them with the relevant team.
+
+Ask the customer whether a backup is available.
+
+Explain the precautionary measures they should take.
+
+If no backup is available, explain the recovery process and the associated cost.
+
+Escalate the case to the Rangers team, following the internal escalation procedure.15. Cloud Hosting and Business HostingCloud Hosting
+
+Region: US.
+
+Minimum tenure: 1 month.
+
+Money-back period: 30 days, subject to the applicable policy.
+
+A dedicated IP may be available if the customer provides a valid reason and the request is approved.Cloud Sites
+
+Region: India.
+
+Dedicated IPs are not supported.16. WordPress Hosting
+
+Standard cPanel access is not provided.
+
+WordPress hosting does not offer a money-back guarantee.
+
+Subdomains are also considered separate websites.
+Example:
+
+sampledomain.com
+
+harry.sampledomain.com
+Both are considered separate websites for the purposes of the applicable hosting policy.File Transfer
+
+Use FTPS for file transfers, according to the hosting platform's requirements.Database Management
+
+phpMyAdmin may be installed or accessed through the WordPress administration panel's plugin or supported database-management options, if permitted by the hosting platform.17. Reseller Linux HostingWHM (Web Host Manager)
+
+Always use WHM to manage reseller hosting accounts.SSL
+
+SSL may not be enabled by default.
+
+A new feature or configuration may need to be enabled before the SSL option appears in cPanel.
+
+A dedicated IP may be required for certain configurations.
+
+Escalate the request to the Rangers team when necessary.WHM Ports
+
+Port 2086: Non-secure WHM access.
+
+Port 2087: Secure WHM access (HTTPS).
+
+Reason → MC → RC
+eKYC .IN domainFAQs1. When is verification required?
+Verification is required when you:
+
+Register a domain
+
+Renew a domain
+
+Transfer a domain
+
+Update the Registrant contact details2. What verifications do I need to complete?
+You must complete both of the following:
+
+Email verification
+
+eKYC (Aadhaar-based verification)3. How much time do I have to complete verification?
+You have 15 days to complete both verifications.4. What happens if I do not complete verification within 15 days?
+Your domain will be suspended, resulting in:
+
+Your website becoming inaccessible
+
+Your email services stopping5. How do I verify my email address?
+
+Open the email sent to your Registrant email address.
+
+Click the Verify Email button or link.6. How do I start eKYC?
+
+Open the SMS or WhatsApp message sent to your Registrant mobile number.
+
+Click the eKYC link.
+
+Follow the instructions on Digio and DigiLocker to complete the verification process.7. What is Digio?
+Digio is a digital verification service provider that facilitates the eKYC process.8. What is DigiLocker?
+DigiLocker is a Government of India platform that enables the digital verification of Aadhaar details.9. Do I need to upload any documents?
+No. eKYC is completed digitally using Aadhaar. No manual document upload is required.10. Which mobile numbers are used for eKYC?
+Two mobile numbers may be required:
+
+Registrant mobile number: Receives the eKYC link.
+
+Aadhaar-linked mobile number: Receives the OTP required during verification.
+You must have access to both mobile numbers to complete the process.11. What if I cannot access my Aadhaar-linked mobile number?
+You will not be able to complete eKYC without access to your Aadhaar-linked mobile number, as the OTP is required for verification.12. What if I do not receive the email verification link?
+
+Check your Spam or Junk folder.
+
+Use the resend option in the Control Panel to request a new verification email.13. What if I do not receive the eKYC link?
+
+Check the mobile number registered as the Registrant contact number.
+
+Retrigger eKYC from the Control Panel to receive a new link.14. What if the eKYC link has expired?
+Retrigger eKYC from the Control Panel to receive a new link.15. Can I use an old verification link?
+No. Only the latest verification link will work. All previously issued links become invalid when a new link is sent.16. What if I do not have access to my Registrant email address?
+You can:
+
+Update the Registrant email address.
+
+Retrigger the verification process.17. Will I receive reminders?
+Yes. Reminders are sent every five days until verification is completed.18. What happens after I complete verification?
+
+Your domain will remain active if it has not been suspended.
+
+If your domain has been suspended, it will be restored after successful verification.
+Domain restoration may take up to 48 hours.19. Who performs the verification?
+The verification process is facilitated by Digio and DigiLocker.20. Does this apply to existing domains?
+Yes. The verification requirements apply to:
+
+New domain registrations
+
+Existing domains undergoing renewal or Registrant contact detail updates21. I have completed verification, but the status still shows as pending. Why?
+After completing eKYC, it may take up to 48 hours for the verification status to be updated in the system.
+During this period:
+
+Your domain will remain active, provided it has not already been suspended.
+
+The verification status may continue to show as pending in the Control Panel.
+This is normal. Please allow up to 48 hours for the system to update the verification status automatically.

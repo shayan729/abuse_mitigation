@@ -1,0 +1,34 @@
+Scamming (Service for Money) & Trademark Infringement
+=====================================================
+
+Process for Handling Suspicious Domains
+The approach to handling domains suspected of scamming activities differs based on the
+domain's age and registration history.
+
+Newly Registered Domains:                                                                                                                      • Action: Immediately suspend any newly registered domain suspected of offering fake services or products in exchange for payment.
+
+Long-Established Domains:                                                                                                                      • Action: If a long-established domain is suspected of scamming, request proof of incorporation and proof of legitimate association with the services or products being offered.                               • Timeline: Provide the domain owner with a 24-hour window to furnish the requested proof.         • Outcome: If the domain owner fails to provide satisfactory evidence of legitimate association within the stipulated timeframe, suspend the domain.
+Documents asked:
+
+Proof of Incorporation.
+
+Proof of authorization with
+
+Business address proof [eg. Utility bills (Telephone/ Electricity) etc.]
+
+Purpose for registering the domain name.
+
+Scam subcategories:
+
+Trademark Infringement:
+Key Point: If a domain name closely resembles a registered trademark and creates
+confusion, this can be considered trademark infringement—even if the website's content is
+unrelated
+Action: If the dispute is only over the domain name and not its content, we should suggest
+the complainant or trademark holder to start a UDRP (Uniform Domain-Name
+Dispute-Resolution Policy) case to resolve ownership. We the abuse team cannot take any
+action against Trademark Infringement Cases.
+UDRP case Workflow: If we receive any UDRP documents from complainant, then we should
+provide an interim to complainant case and then escalate the case to compliance team who
+handles these type of cases according to brand type (wholesale or retail queues as per the
+domain brand)

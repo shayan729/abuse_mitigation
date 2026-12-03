@@ -1,0 +1,40 @@
+Counterfeit and Whois Inaccuracy
+================================
+
+Counterfeit:
+Domains impersonating a brand and selling counterfeit product, usually .shop or popular TLDs. often sells at a much cheaper rate than normal
+Actions:
+If younger than a year: immediate suspension using counterfeit template
+If older than a year domain then 24hrs given to the owner of the domain to submit proof of legitimacy.
+Required Documents:
+
+Proof of Incorporation
+
+Proof of Association/Authorization (with the Brand]
+
+Purchase Receipts for the sale of all products
+
+Import/Export license for the products listed on the website
+
+Whois inaccuracy:
+Discrepancy in the registrants details. 
+Action:
+• Domains under 2 years: 24-hour grace period to update details.
+• Domains 3 years or older: 48-hour grace period.
+Required Documents:
+
+Registrant Photo ID (Govt. issued Passport/Driving License/Aadhaar Front Side/Other)
+
+Address Proof (Back Side of Aadhaar Card/Electricity bill/Other utility bills/GST Certificate or Proof of Incorporation)
+
+Phone Number Proof (Any records of transactions, such as mobile app recharges for SIM cards, bills, invoices, or telephone bills) Note: Domains are not suspended immediately for Whois inaccuracies; ensure the case is not a law enforcement data request.
+
+Data Requests for Domain Owner Info
+Key Point: Domain owner details are only shared by Abuse Tier 2 [Legal Team] if a valid
+subpoena, court order, or request from a verified authority (police, government, FBI, law
+firms) is provided.
+Action:
+• Without legal documents, direct requesters to the correct legal process (e.g., MLAT via US
+DOJ).
+• If valid documents are given, provide an interim update to complainant case and escalate
+to Abuse Tier 2 for legal handling.

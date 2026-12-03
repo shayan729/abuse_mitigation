@@ -1,0 +1,70 @@
+Privacy Protection
+==================
+
+Hello Team (Privacy Protect Template),
+ 
+Thank you for bringing this to our notice. Please be informed, Privacy Protect is just a service enabled on the domain name.
+ 
+Kindly contact the current registrar or hosting provider via the abuse contact email address, which can be found on the website https://centralops.net/co/ .
+ 
+Feel free to reach out to us for further queries.
+ 
+Regards, 
+PrivacyProtect.org
+__________________________________________________________________________________________________________
+PP disabled:
+
+ Hello Team,
+
+ Thank you for reaching out to us. Please note that we have disabled the Privacy Protect services on the reported domain name. Kindly reach out to the on-record registrar as they will be in a better position to further assist you.
+
+ Feel free to reach out to us for further queries.
+
+ Regards,
+ PrivacyProtect.org
+__________________________________________________________________________________________________________
+DN does not have PP:
+
+ Hello Team,
+
+ Thank you for reaching out to us. Kindly note, the domain name '_______' does not avail Privacy Protect Services from us.
+
+ Thus, we suggest you get in touch with the on-record registrar of the domain name as they shall be in a better position to assist you with the issue.
+https://www.whois.com/whois/
+ Feel free to reach out to us for further queries.
+
+ Regards,
+ PrivacyProtect.org
+__________________________________________________________________________________________________________
+EU domain name:
+Hello Team,
+
+Privacy Protect is just a service enabled on the domain name. Please note, the contact details of the domain name '______' belong to an individual of the European Union (EU).
+Hence, we are unable to disable the Privacy service. However, the reported domain name has already been suspended.
+ 
+Regards,
+Privacyprotect.org
+__________________________________________________________________________________________________________
+( no evidence to take action on )
+ 
+Hello Team,
+
+Thank you for reaching out to us. Please note that we shall not be in a position to take any action against the domain name due to lack of evidence.
+Therefore, you are requested to provide us with some concrete evidence supporting your claim. Upon receipt of a response, we shall review the case and take necessary actions as per our AUP/TOS.
+ 
+Furthermore, Privacy Protect is just a service enabled on the domain name. Thus, you can reach to the on-record registrar or hosting provider via the abuse contact email address, which can be found on the website ( https://centralops.net/co/ ).
+Feel free to reach out to us for further queries.
+
+Regards,
+PrivacyProtect.org
+__________________________________________________________________________________________________________
+Copyright case: For PP cases
+
+Hello Team,
+
+Kindly note, Privacy Protect is just a service enabled on the domain name.
+Please note that the issue you brought to our notice is regarding the content hosted on the website and therefore, needs to be filed with the Hosting Provider.
+Please find the hosting provider's details of the domain name at https://centralops.net/co/
+
+Regards,
+PrivacyProtect.org

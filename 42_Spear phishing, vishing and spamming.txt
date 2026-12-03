@@ -1,0 +1,31 @@
+Spear phishing, vishing and spamming
+====================================
+
+Spear phishing:
+Obtain email header and body for verification and identification of the true sender.
+Action process:
+• Intentional Fraud: If the spear phishing attack is determined to be intentional, the
+domains involved should be suspended immediately with notification.
+• Older Domains: For much older domains, it is advisable to consult with any senior
+team member before suspension to consider any potential impact on legitimate
+services.
+
+Vishing:
+Action process:
+Only taken if domain is under our management, escalate to their respective telecom provider.
+
+Spamming:
+Sending of unsolicited bulk emails, promotional content and unwanted messages as per our AUP.
+important to request the email header and body for investigation. The email header can provide information about the sender, recipient, and routing of the email, while the email body can reveal the content of the message and any embedded links.
+A crucial step in the investigation process is to inspect any embedded links (Href) in the
+email. If phishing is detected within these links, the incident should be treated immediately as
+phishing, and prompt suspension measures should be taken.
+
+Actions:
+• Intentional Spam: If the spamming is determined to be intentional, the domain owner
+should be asked for justification. A 24-hour window should be given for the domain
+owner to provide a valid explanation before suspension.
+• Compromised Domains: If the spamming is the result of a compromised domain, an
+initial warning should be issued to the domain owner. If the spamming continues after
+the warning, the domain owner should be asked for an explanation and given a
+24-hour remediation period before suspension

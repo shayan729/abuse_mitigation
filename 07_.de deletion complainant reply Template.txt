@@ -1,0 +1,13 @@
+.de deletion complainant reply Template
+=======================================
+
+Hello Team (.de deletion complainant reply Template),
+ 
+Thank you for getting back to us. Kindly note, we have initiated the deletion of domain name '__________(.)de' as it violates our AUP. However the deletion process might take 7 to 8 days to complete.
+ 
+Feel free to reach out to us for further queries.
+ 
+ 
+Regards,
+Abuse Mitigation Team
+___________
